@@ -34,9 +34,14 @@ less AMYA1_ASPRO.aa.fasta
 このタンパク質の配列をクエリーに、コウジカビゲノムを検索先のデータベースとして、配列検索を行う。ここではBLASTという配列検索ツールを使う。
 
 ```bash
-$ makeblastdb -in AO.genome.fasta -dbtype nucl -out AO_genome_db
-$ tblastn -query AMYA1_ASPRO.aa.fasta -db AO_genome_db -evalue 1.0e-20 > blast_result.txt
+# データベース作成
+makeblastdb -in AO.genome.fasta -dbtype nucl -out AO_genome_db -blastdb_version 4
+# BLAST検索
+tblastn -query AMYA1_ASPRO.aa.fasta -db AO_genome_db -evalue 1.0e-20 > blast_result.txt
 ```
+
+(注：ここでは、makeblastdb コマンド実行時に、本書の文中にはない、-blastdb_version 4 というオプションを付加している。これは、ここで利用しているsandbox.bio 環境の制約によるものであり、通常の解析では不要である。)
+
 
 結果を確認しよう。
 

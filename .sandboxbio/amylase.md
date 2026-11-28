@@ -25,24 +25,27 @@ less AO.genome.fasta
 
 醸造におけるコウジカビの重要な機能の一つはデンプンの分解である。その主役となる酵素タンパク質が α-アミラーゼ であり、そのアミノ酸配列はすでに公的データベースに登録されている。ここでは、このタンパク質配列を出発点として、コウジカビゲノム上で対応する遺伝子を探索してみよう。公的データベースからダウンロードしたαーアミラーゼのタンパク質のアミノ酸配列は、`AMYA1_ASPRO.aa.fasta`、の名前で保存されている。中身を確認してみよう。
 
+以上のようにタンパク質のアミノ酸配列をクエリにゲノム中で検索するのが、本書本文中の記述であるが、sandbox.bio 環境の制約のため、ここでは、CDS配列をクエリにして、ゲノム中で検索することにする。CDS配列は、タンパク質のアミノ酸配列をコードする塩基配列であり、ここでは、`POC1B3.cds.fa`という名前で保存されている。中身を確認してみよう。
+
 ```bash
-less AMYA1_ASPRO.aa.fasta
+less POC1B3.cds.fa
 ```
 
-先に見たゲノムシーケンスと比べると、ともにFASTA形式であるが、こちらはアミノ酸の20文字表記で記述されていることが分かる。これが、α-アミラーゼタンパク質の一次構造を表すアミノ酸配列である。
-
-このタンパク質の配列をクエリーに、コウジカビゲノムを検索先のデータベースとして、配列検索を行う。ここではBLASTという配列検索ツールを使う。
+このCDS配列をクエリーに、コウジカビゲノムを検索先のデータベースとして、配列検索を行う。ここではBLASTという配列検索ツールを使う。
 
 (データベース構築)
 ```bash
 makeblastdb -in AO.genome.fasta -dbtype nucl -out AO_genome_db -blastdb_version 4
 ```
-(BLAST検索)
-```bash
-tblastn -query AMYA1_ASPRO.aa.fasta -db AO_genome_db -evalue 1.0e-20 > blast_result.txt
-```
 
 (注：ここでは、makeblastdb コマンド実行時に、本書の文中にはない、-blastdb_version 4 というオプションを付加している。これは、ここで利用しているsandbox.bio 環境の制約によるものであり、通常の解析では不要である。)
+
+
+(BLAST検索)
+```bash
+blastn -query POC1B3.cds.fa -db AO_genome_db -evalue 1.0e-20 > blast_result.txt
+```
+
 
 
 結果を確認しよう。

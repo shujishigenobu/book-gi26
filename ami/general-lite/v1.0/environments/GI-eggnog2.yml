@@ -1,0 +1,8 @@
+name: GI-eggnog2
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - eggnog-mapper=2.1.15
+prefix: /home/ubuntu/miniforge3/envs/GI-eggnog2

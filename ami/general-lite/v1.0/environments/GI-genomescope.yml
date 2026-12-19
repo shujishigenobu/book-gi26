@@ -1,0 +1,8 @@
+name: GI-genomescope
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - genomescope2
+  - kmer-jellyfish=2.3.1
+prefix: /home/ubuntu/miniforge3/envs/GI-genomescope

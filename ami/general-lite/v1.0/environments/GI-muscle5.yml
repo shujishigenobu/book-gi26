@@ -1,0 +1,7 @@
+name: GI-muscle5
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - muscle=5.3
+prefix: /home/ubuntu/miniforge3/envs/GI-muscle5

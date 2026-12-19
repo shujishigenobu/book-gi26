@@ -1,0 +1,8 @@
+# packages in environment at /home/ubuntu/miniforge3/envs/GI-muscle5:
+#
+# Name                     Version          Build            Channel
+_openmp_mutex              4.5              20_gnu           conda-forge
+libgcc                     16.2.0           ha9f2e26_8       conda-forge
+libgomp                    16.2.0           he0feb66_8       conda-forge
+libstdcxx                  16.2.0           h934c35e_8       conda-forge
+muscle                     5.3              h9948957_3       bioconda

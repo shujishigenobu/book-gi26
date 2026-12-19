@@ -1,0 +1,1366 @@
+environment	package	version	build	license
+base	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+base	_python_abi3_support	1.0	hd8ed1ab_3	MIT
+base	annotated-types	0.8.0	pyhd8ed1ab_0	MIT
+base	anyio	4.16.0	pyh5ded981_1	MIT
+base	archspec	0.2.6	pyhd8ed1ab_0	MIT OR Apache-2.0
+base	backports.zstd	1.8.0	py314h723298c_1	Python-2.0
+base	boltons	26.2.0	pyhd8ed1ab_0	BSD-3-Clause
+base	brotli-python	1.2.1	py314hcd2bdb6_0	MIT
+base	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+base	c-ares	1.34.9	hebe6cf0_0	MIT
+base	ca-certificates	2026.10.23	hbd8a1cb_0	ISC
+base	cached-property	2.0.1	pyhcf101f3_0	BSD-3-Clause
+base	cached_property	2.0.1	pyhcf101f3_0	BSD-3-Clause
+base	certifi	2026.10.23	pyhd8ed1ab_3	ISC
+base	charset-normalizer	3.5.2	h1114479_0	MIT
+base	colorama	0.4.6	pyhd8ed1ab_1	BSD-3-Clause
+base	conda	26.9.4	py314h9e666f3_0	BSD-3-Clause
+base	conda-index	0.13.0	pyh5ded981_0	BSD-3-Clause
+base	conda-libmamba-solver	26.10.0	pyh5ded981_0	BSD-3-Clause
+base	conda-lockfiles	0.2.2	pyhd8ed1ab_0	BSD-3-Clause
+base	conda-package-handling	2.6.0	pyh5ded981_0	BSD-3-Clause
+base	conda-package-streaming	0.13.0	pyhd8ed1ab_0	BSD-3-Clause
+base	conda-pypi	0.13.0	pyh5ded981_1	MIT
+base	conda-rattler-solver	26.10.2	pyh5ded981_0	BSD-3-Clause
+base	conda-self	0.3.0	pyhd8ed1ab_0	BSD-3-Clause
+base	cpp-expected	1.3.1	h171cf75_1	CC0-1.0
+base	cpython	3.14.10	py314hd8ed1ab_100	Python-2.0
+base	distro	1.9.0	pyhd8ed1ab_1	Apache-2.0
+base	fmt	12.1.0	h76c4fd7_1	MIT
+base	frozendict	2.5.0	pyhb5810a6_0	LGPL-3.0-only
+base	h11	0.16.0	pyhcf101f3_1	MIT
+base	h2	4.4.1	pyhcf101f3_0	MIT
+base	hpack	4.2.0	pyhd8ed1ab_0	MIT
+base	httpcore2	2.16.0	pyh5ded981_0	BSD-3-Clause
+base	httpx2	2.16.0	pyh4fe4dc5_0	BSD-3-Clause
+base	hyperframe	6.1.0	pyhd8ed1ab_0	MIT
+base	icu	78.3	py310h44b86e0_2	MIT
+base	idna	3.20	pyh5ded981_0	BSD-3-Clause
+base	importlib-metadata	10.0.0	pyh5ded981_0	Apache-2.0
+base	jinja2	3.1.6	pyhcf101f3_1	BSD-3-Clause
+base	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+base	krb5	1.22.2	hbc21106_2	MIT
+base	ld_impl_linux-64	2.46.1	default_hbd61a6d_103	GPL-3.0-only
+base	libarchive	3.8.11	gpl_h3152399_100	BSD-2-Clause
+base	libcurl	8.23.0	ha042cf0_0	curl
+base	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+base	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+base	libexpat	2.9.0	hd2095e1_0	MIT
+base	libffi	3.7.0	h81df57d_1	MIT
+base	libgcc	16.2.0	ha9f2e26_7	GPL-3.0-only WITH GCC-exception-3.1
+base	libgomp	16.2.0	he0feb66_7	GPL-3.0-only WITH GCC-exception-3.1
+base	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+base	liblzma	5.8.3	hb03c661_1	0BSD
+base	libmamba	2.9.0	py314h6ba947b_3	BSD-3-Clause
+base	libmamba-spdlog	2.9.0	h340cb06_3	BSD-3-Clause
+base	libmambapy	2.9.0	py314h6226ee1_3	BSD-3-Clause
+base	libmpdec	4.0.0	hb03c661_2	BSD-2-Clause
+base	libmsgpack-c	6.1.0	h54a6638_7	BSL-1.0
+base	libnghttp2	1.71.0	hc5e5977_0	MIT
+base	libpsl	0.23.1	hd9e3e90_1	MIT
+base	libpython	3.14.10	hd51c5da_100_cp314	Python-2.0
+base	libsolv	0.7.41	h72ddc62_0	BSD-3-Clause
+base	libsqlite	3.54.1	h13e7031_0	blessing
+base	libssh2	1.11.1	h6154650_1	BSD-3-Clause
+base	libstdcxx	16.2.0	h934c35e_7	GPL-3.0-only WITH GCC-exception-3.1
+base	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+base	libxml2-16	2.15.4	hf3af7cc_1	MIT
+base	libxml2	2.15.4	h7df9aa5_1	MIT
+base	libzlib	1.3.2	h25fd6f3_3	Zlib
+base	lz4-c	1.10.0	hee9eb32_2	BSD-2-Clause
+base	lzo	2.10	hebe6cf0_1003	GPL-2.0-or-later
+base	mamba	2.9.0	h323ee07_3	BSD-3-Clause
+base	markupsafe	3.0.4	py314h93e9acf_4	BSD-3-Clause
+base	menuinst	2.5.2	pyhba3e0a1_4	BSD-3-Clause AND MIT
+base	msgpack-python	1.2.4	py314h5383ef5_0	Apache-2.0
+base	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+base	nlohmann_json-abi	3.12.0	h0f90c79_2	MIT
+base	openssl	3.6.5	h781a0a9_0	Apache-2.0
+base	packaging	26.3	pyhc364b38_0	Apache-2.0
+base	pip	26.2.2	pyh145f28c_2	MIT
+base	platformdirs	4.14.5	pyh5ded981_0	MIT
+base	pluggy	1.7.0	pyh5ded981_0	MIT
+base	py-rattler	0.28.1	py311hc91d8b8_0	BSD-3-Clause
+base	pybind11-abi	11	hc364b38_1	BSD-3-Clause
+base	pycosat	0.6.6	py314h89acca1_6	MIT
+base	pydantic	2.14.3	pyh5ded981_0	MIT
+base	pydantic-core	2.50.4	py314h7e8cd81_0	MIT
+base	pyproject_hooks	1.3.3	pyhd8ed1ab_0	MIT
+base	pysocks	1.7.1	pyha55dd90_7	BSD-3-Clause
+base	python	3.14.10	hcd007b5_100_cp314	Python-2.0
+base	python-build	1.6.1	pyhc364b38_0	MIT
+base	python-gil	3.14.10	h4df99d1_100	Python-2.0
+base	python-installer	1.1.0	pyhe730653_0	MIT
+base	python_abi	3.14	9_cp314	BSD-3-Clause
+base	readline	8.3	hd6e31c0_1	GPL-3.0-only
+base	reproc	14.2.8.post0	hee9eb32_0	MIT
+base	reproc-cpp	14.2.8.post0	h1c70be6_0	MIT
+base	requests	2.34.2	pyhcf101f3_0	Apache-2.0
+base	ruamel.yaml	0.19.1	pyhcf101f3_0	MIT
+base	ruamel.yaml.clib	0.2.15	py314hfe1a184_5	MIT
+base	setuptools	84.2.1	pyhe730653_0	MIT
+base	simdjson	5.0.6	h4dbf13b_0	Apache-2.0
+base	spdlog	1.17.0	hb6aa676_2	MIT
+base	tk	8.6.13	noxft_h1df4ec4_4	TCL
+base	tomli	2.5.0	pyh5ded981_0	MIT
+base	tomli-w	1.2.0	pyhd8ed1ab_0	MIT
+base	tqdm	4.70.1	pyhfa0c392_0	MPL-2.0 and MIT
+base	truststore	0.10.5	pyh5ded981_0	MIT
+base	typing-extensions	4.16.0	h69aa097_0	PSF-2.0
+base	typing-inspection	0.4.5	pyh5ded981_0	MIT
+base	typing_extensions	4.16.0	pyhcf101f3_0	PSF-2.0
+base	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+base	unearth	0.19.0	pyhd8ed1ab_0	MIT
+base	urllib3	2.8.0	pyhd8ed1ab_0	MIT
+base	yaml-cpp	0.8.0	h54a6638_1	MIT
+base	zipp	4.1.2	pyh5ded981_0	MIT
+base	zstd	1.5.7	hb78ec9c_7	BSD-3-Clause
+GI-R	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-R	_r-mutex	1.0.1	anacondar_1	BSD
+GI-R	argcomplete	3.9.1	pyh5ded981_0	Apache-2.0
+GI-R	binutils_impl_linux-64	2.46.1	bootstrap_h59bd682_3	GPL-3.0-only
+GI-R	binutils_linux-64	2.46.1	bootstrap_h4852527_3	GPL-3.0-only
+GI-R	bioconductor-annotationdbi	1.68.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-biobase	2.66.0	r44h3df3fcb_0	Artistic-2.0
+GI-R	bioconductor-biocgenerics	0.52.0	r44hdfd78af_3	Artistic-2.0
+GI-R	bioconductor-biocparallel	1.40.0	r44he5774e6_1	GPL-2 | GPL-3
+GI-R	bioconductor-biostrings	2.74.0	r44h3df3fcb_1	Artistic-2.0
+GI-R	bioconductor-clusterprofiler	4.14.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-data-packages	20260207	hdfd78af_3	MIT
+GI-R	bioconductor-dose	4.0.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-edger	4.4.0	r44h3df3fcb_0	GPL (>=2)
+GI-R	bioconductor-enrichplot	1.26.1	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-fgsea	1.32.2	r44he5774e6_0	MIT + file LICENCE
+GI-R	bioconductor-genomeinfodb	1.42.0	r44hdfd78af_2	Artistic-2.0
+GI-R	bioconductor-genomeinfodbdata	1.2.13	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-ggtree	3.14.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-go.db	3.20.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-gosemsim	2.32.0	r44he5774e6_1	Artistic-2.0
+GI-R	bioconductor-iranges	2.40.0	r44h3df3fcb_2	Artistic-2.0
+GI-R	bioconductor-keggrest	1.46.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-limma	3.62.1	r44h15a9599_1	GPL (>=2)
+GI-R	bioconductor-qvalue	2.38.0	r44hdfd78af_0	LGPL
+GI-R	bioconductor-s4vectors	0.44.0	r44h3df3fcb_2	Artistic-2.0
+GI-R	bioconductor-treeio	1.30.0	r44hdfd78af_0	Artistic-2.0
+GI-R	bioconductor-tximport	1.34.0	r44hdfd78af_0	LGPL (>=2)
+GI-R	bioconductor-ucsc.utils	1.2.0	r44h9ee0642_1	Artistic-2.0
+GI-R	bioconductor-xvector	0.46.0	r44h15a9599_2	Artistic-2.0
+GI-R	bioconductor-zlibbioc	1.52.0	r44h3df3fcb_2	Artistic-2.0 + file LICENSE
+GI-R	bwidget	1.10.1	hfc2019e_3	TCL
+GI-R	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-R	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-R	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-R	cairo	1.18.6	h3c89d7e_0	LGPL-2.1-only or MPL-1.1
+GI-R	curl	8.24.0	h4c5f8ca_0	curl
+GI-R	font-ttf-dejavu-sans-mono	2.37	hc364b38_1	BSD-3-Clause
+GI-R	font-ttf-inconsolata	3.000	hc364b38_1	OFL-1.1
+GI-R	font-ttf-source-code-pro	2.038	hc364b38_1	OFL-1.1
+GI-R	font-ttf-ubuntu	0.83	hc364b38_5	Ubuntu-font-1.0
+GI-R	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-R	fonts-conda-ecosystem	1	hc364b38_1	BSD-3-Clause
+GI-R	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-R	fribidi	1.0.18	h7cc23a3_0	LGPL-2.1-or-later
+GI-R	gcc_impl_linux-64	16.2.0	hf10c6be_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	gcc_linux-64	16.2.0	h0ab548f_4	BSD-3-Clause
+GI-R	gfortran_impl_linux-64	16.2.0	hf930d89_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	glpk	5.0	h445213a_0	GPL-3.0-or-later
+GI-R	gmp	6.3.0	hfd2156b_3	GPL-2.0-or-later OR LGPL-3.0-or-later
+GI-R	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-R	gsl	2.7	he838d99_0	GPL-3.0-or-later
+GI-R	gxx_impl_linux-64	16.2.0	h0d273dc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	gxx_linux-64	16.2.0	h223162a_4	BSD-3-Clause
+GI-R	icu	78.3	py310h44b86e0_2	MIT
+GI-R	jq	1.8.2	h280c20c_1	MIT
+GI-R	kernel-headers_linux-64	6.12.0	he073ed8_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-R	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+GI-R	krb5	1.22.3	hcdfc7bb_1	MIT
+GI-R	ld_impl_linux-64	2.46.1	bootstrap_ha15bf96_3	GPL-3.0-only
+GI-R	lerc	4.3.0	he78707d_0	Apache-2.0
+GI-R	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-R	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-R	libcurl	8.24.0	h4c5f8ca_0	curl
+GI-R	libdeflate	1.26	h351257e_0	MIT
+GI-R	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-R	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+GI-R	libexpat	2.11.0	hd2095e1_0	MIT
+GI-R	libffi	3.7.0	h81df57d_1	MIT
+GI-R	libfreetype	2.15.0	hfc2019e_1	GPL-2.0-only OR FTL
+GI-R	libfreetype6	2.15.0	h287fe76_1	GPL-2.0-only OR FTL
+GI-R	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libgcc-devel_linux-64	16.2.0	he3ce08f_108	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libgcc-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libgfortran	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libgfortran5	16.2.0	h6b99dfc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libglib	2.90.1	h569388d_2	LGPL-2.1-or-later
+GI-R	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libharfbuzz	15.0.0	h23af247_0	MIT
+GI-R	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-R	libjpeg-turbo	3.2.2	hebe6cf0_1	IJG AND BSD-3-Clause AND Zlib
+GI-R	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-R	liblzma	5.8.5	h7cc23a3_0	0BSD
+GI-R	libmpdec	4.0.0	hb03c661_2	BSD-2-Clause
+GI-R	libnghttp2	1.71.0	hc5e5977_1	MIT
+GI-R	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-R	libpango	1.58.2	hce4e988_3	LGPL-2.1-or-later
+GI-R	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-R	libpsl	0.23.1	hd9e3e90_1	MIT
+GI-R	libsanitizer	16.2.0	h3048135_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libsqlite	3.54.1	h13e7031_0	blessing
+GI-R	libssh2	1.11.1	h1814cea_3	BSD-3-Clause
+GI-R	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libstdcxx-devel_linux-64	16.2.0	h86e191b_108	GPL-3.0-only WITH GCC-exception-3.1
+GI-R	libtiff	4.7.2	h0787c44_3	HPND
+GI-R	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-R	libuv	1.52.1	h280c20c_1	MIT
+GI-R	libwebp-base	1.6.0	hd42ef1d_1	BSD-3-Clause
+GI-R	libxcb	1.17.0	hb83e432_3	MIT
+GI-R	libxml2-16	2.15.4	hf3af7cc_1	MIT
+GI-R	libxml2	2.15.4	h7df9aa5_1	MIT
+GI-R	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-R	make	4.4.1	h1114479_4	GPL-3.0-or-later
+GI-R	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-R	oniguruma	6.9.10	hebe6cf0_1	BSD-2-Clause
+GI-R	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-R	pcre2	10.47	h8b3dc9c_1	BSD-3-Clause
+GI-R	pip	26.3.1	pyh145f28c_0	MIT
+GI-R	pixman	0.46.4	h54a6638_3	MIT
+GI-R	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-R	python	3.15.2	hbb36913_103_cp315	Python-2.0
+GI-R	python_abi	3.15	9_cp315	BSD-3-Clause
+GI-R	pyyaml	6.0.5	py315h4aa9e2b_0	MIT
+GI-R	r-ape	5.8_1	r44h3704496_2	GPL-2.0-or-later
+GI-R	r-aplot	0.3.2	r44hacb3a79_0	Artistic-2.0
+GI-R	r-askpass	1.2.1	r44h54b55ab_1	MIT
+GI-R	r-base	4.4.3	hd767689_13	GPL-2.0-or-later
+GI-R	r-base64enc	0.1_6	r44h54b55ab_0	GPL-2.0-or-later
+GI-R	r-bh	1.87.0_1	r44hc72bb7e_1	BSL-1.0
+GI-R	r-bit	4.6.0	r44h54b55ab_1	GPL-2.0-or-later
+GI-R	r-bit64	4.8.6	r44hddc5280_0	GPL-2.0-only
+GI-R	r-blob	1.3.0	r44hc72bb7e_0	GPL-3.0-only
+GI-R	r-cachem	1.1.0	r44h54b55ab_2	MIT
+GI-R	r-cli	3.6.6	r44h3697838_0	MIT
+GI-R	r-codetools	0.2_20	r44hc72bb7e_2	GPL-2.0-or-later
+GI-R	r-colorspace	2.1_3	r44h54b55ab_0	BSD-3-Clause
+GI-R	r-cowplot	1.2.0	r44hc72bb7e_2	GPL-2.0-only
+GI-R	r-cpp11	0.5.5	r44h785f33e_0	MIT
+GI-R	r-crayon	1.5.3	r44hc72bb7e_2	MIT
+GI-R	r-curl	8.3.0	r44h444973c_0	MIT
+GI-R	r-data.table	1.18.6.1	r44hbd9402d_0	MPL-2.0
+GI-R	r-dbi	1.4.0	r44hacb3a79_0	LGPL-2.1-or-later
+GI-R	r-digest	0.6.39	r44h3697838_0	GPL-2.0-or-later
+GI-R	r-dplyr	1.2.1	r44h3697838_0	MIT
+GI-R	r-dqrng	0.3.2	r44h3697838_2	AGPL-3.0-only
+GI-R	r-ellipsis	0.3.3	r44h54b55ab_0	MIT
+GI-R	r-fansi	1.0.7	r44h54b55ab_0	GPL-2.0-or-later
+GI-R	r-farver	2.1.2	r44h3697838_2	MIT
+GI-R	r-fastmap	1.2.0	r44h3697838_2	MIT
+GI-R	r-fastmatch	1.1_8	r44h54b55ab_0	GPL-2.0-only
+GI-R	r-fnn	1.1.4.1	r44h3697838_2	GPL-2.0-or-later
+GI-R	r-formatr	1.14	r44hc72bb7e_3	GPL-2.0-or-later
+GI-R	r-fs	2.1.0	r44h3697838_0	MIT
+GI-R	r-futile.logger	1.4.9	r44hc72bb7e_0	LGPL-3.0-only
+GI-R	r-futile.options	1.0.1	r44hc72bb7e_1006	LGPL-3.0-only
+GI-R	r-generics	0.1.4	r44hc72bb7e_1	MIT
+GI-R	r-ggforce	0.5.0	r44h3697838_1	MIT
+GI-R	r-ggfun	0.2.3	r44hacb3a79_0	Artistic-2.0
+GI-R	r-ggnewscale	0.5.2	r44hc72bb7e_1	GPL-3.0-only
+GI-R	r-ggplot2	4.0.5	r44h9cad52b_0	MIT
+GI-R	r-ggplotify	0.1.4	r44hacb3a79_0	Artistic-2.0
+GI-R	r-ggrepel	0.9.8	r44h3697838_0	GPL-3.0-only
+GI-R	r-ggridges	0.5.7	r44hc72bb7e_1	GPL-2
+GI-R	r-ggtangle	0.1.7	r44hacb3a79_0	Artistic-2.0
+GI-R	r-glue	1.8.1	r44h54b55ab_0	MIT
+GI-R	r-gridgraphics	0.5_1	r44hc72bb7e_4	GPL (>= 2)
+GI-R	r-gson	0.2.2	r44hacb3a79_0	Artistic-2.0
+GI-R	r-gtable	0.3.6	r44hc72bb7e_1	MIT
+GI-R	r-httr	1.4.9	r44hacb3a79_0	MIT
+GI-R	r-igraph	2.3.4	r44h58b3285_0	GPL-2.0-or-later
+GI-R	r-irlba	2.4.1	r44h235e1a0_0	GPL-3.0-only
+GI-R	r-isoband	0.3.0	r44h3697838_0	MIT
+GI-R	r-jsonlite	2.0.0	r44h54b55ab_1	MIT
+GI-R	r-labeling	0.4.3	r44hc72bb7e_2	MIT
+GI-R	r-lambda.r	1.2.4	r44hc72bb7e_5	LGPL-3.0-only
+GI-R	r-lattice	0.23_1	r44hddc5280_0	GPL-2.0-or-later
+GI-R	r-lazyeval	0.2.3	r44h54b55ab_0	GPL-3.0-only
+GI-R	r-lifecycle	1.0.5	r44hc72bb7e_0	MIT
+GI-R	r-locfit	1.5_9.12	r44h54b55ab_1	GPL-2.0-or-later
+GI-R	r-magrittr	2.0.5	r44h54b55ab_0	MIT
+GI-R	r-mass	7.3_66	r44h54b55ab_0	GPL-2.0-or-later
+GI-R	r-matrix	1.7_6	r44h0e4624f_0	GPL-2.0-or-later
+GI-R	r-memoise	2.0.1	r44hc72bb7e_4	MIT
+GI-R	r-mime	0.13	r44h54b55ab_1	GPL-2.0-or-later
+GI-R	r-munsell	0.5.1	r44hc72bb7e_2	MIT
+GI-R	r-nlme	3.1_170	r44heaba542_0	GPL-2.0-or-later
+GI-R	r-openssl	2.6.0	r44haecc533_0	MIT
+GI-R	r-patchwork	1.3.2	r44hc72bb7e_1	MIT
+GI-R	r-pillar	1.11.1	r44hc72bb7e_0	GPL-3.0-only
+GI-R	r-pkgconfig	2.0.3	r44hc72bb7e_5	MIT
+GI-R	r-plyr	1.8.9	r44h3697838_3	MIT
+GI-R	r-png	0.1_9	r44haf2892b_0	GPL-2.0-only OR GPL-3.0-only
+GI-R	r-polyclip	1.10_7	r44h3697838_1	BSL-1.0
+GI-R	r-purrr	1.2.2	r44h54b55ab_0	MIT
+GI-R	r-r.methodss3	1.8.2	r44hc72bb7e_4	LGPL-2.1-or-later
+GI-R	r-r.oo	1.27.1	r44hc72bb7e_1	LGPL-2.1-or-later
+GI-R	r-r.utils	2.13.0	r44hc72bb7e_1	LGPL-2.1-or-later
+GI-R	r-r6	2.6.1	r44hc72bb7e_1	MIT
+GI-R	r-rappdirs	0.3.4	r44h54b55ab_0	MIT
+GI-R	r-rcolorbrewer	1.1_3	r44h785f33e_4	Apache-2.0
+GI-R	r-rcpp	1.1.2	r44h3697838_0	GPL-2.0-or-later
+GI-R	r-rcppannoy	0.0.23	r44h3697838_0	GPL-2.0-or-later
+GI-R	r-rcppeigen	0.5.0.1_1	r44h1fcd065_0	GPL-2.0-or-later
+GI-R	r-rcppprogress	0.4.2	r44hc72bb7e_5	GPL-3.0-or-later
+GI-R	r-reshape2	1.4.5	r44h3697838_0	MIT
+GI-R	r-rlang	1.3.0	r44h3697838_0	GPL-3.0-only
+GI-R	r-rspectra	0.16_2	r44h3704496_2	MPL-2.0
+GI-R	r-rsqlite	3.54.1	r44h99e4faf_0	LGPL-2.1-or-later
+GI-R	r-rtsne	0.17	r44hf1899b2_3	LicenseRef-FOSS AND LicenseRef-BSDLike
+GI-R	r-s7	1.0.1	r44hddc5280_0	MIT
+GI-R	r-scales	1.4.0	r44hc72bb7e_1	MIT
+GI-R	r-scatterpie	0.2.6	r44hc72bb7e_1	Artistic-2.0
+GI-R	r-sitmo	2.0.2	r44h3697838_4	MIT
+GI-R	r-snow	0.4_4	r44hc72bb7e_4	GPL-2.0-or-later
+GI-R	r-statmod	1.5.3	r44he82626a_0	GPL-2.0-or-later
+GI-R	r-stringi	1.8.9	r44h3d52c89_0	FOSS
+GI-R	r-stringr	1.6.0	r44h785f33e_0	MIT
+GI-R	r-sys	3.4.3	r44h54b55ab_1	MIT
+GI-R	r-systemfonts	1.3.6	r44hf356a63_0	MIT
+GI-R	r-tibble	3.3.1	r44h54b55ab_0	MIT
+GI-R	r-tidyr	1.3.2	r44h3697838_0	MIT
+GI-R	r-tidyselect	1.2.1	r44hc72bb7e_2	MIT
+GI-R	r-tidytree	0.5.0	r44hacb3a79_0	Artistic-2.0
+GI-R	r-tweenr	2.0.3	r44h3697838_2	MIT
+GI-R	r-utf8	1.2.6	r44h54b55ab_1	Apache-2.0
+GI-R	r-uwot	0.2.5	r44hfa9885e_0	GPL-3.0-or-later
+GI-R	r-vctrs	0.7.3	r44h3697838_0	MIT
+GI-R	r-venndiagram	1.8.2	r44hc72bb7e_0	GPL-2
+GI-R	r-viridislite	0.4.3	r44hc72bb7e_0	MIT
+GI-R	r-withr	3.0.3	r44hc72bb7e_0	GPL-2.0-or-later
+GI-R	r-yulab.utils	0.2.7	r44hacb3a79_0	Artistic-2.0
+GI-R	readline	8.3	h45f7bd0_2	GPL-3.0-only
+GI-R	sed	4.10	h529d415_1	GPL-3.0-only
+GI-R	sysroot_linux-64	2.39	hc4b9eeb_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-R	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-R	tktable	2.10	h0eb2ad0_11	TCL
+GI-R	tomlkit	0.15.3	pyh5ded981_0	MIT
+GI-R	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-R	xmltodict	1.1.1	pyh5ded981_0	MIT
+GI-R	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-R	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-R	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-R	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-R	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-R	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-R	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-R	xorg-libxt	1.3.1	h7cc23a3_1	MIT
+GI-R	yaml	0.2.7	hebe6cf0_0	MIT
+GI-R	yq	4.4.5	pyh5ded981_0	Apache-2.0
+GI-R	zstd	1.6.0	h5c3369b_0	BSD-3-Clause
+GI-dgenies	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-dgenies	_python_abi3_support	1.0	hd8ed1ab_3	MIT
+GI-dgenies	backports.zstd	1.8.1	py314h723298c_1	Python-2.0
+GI-dgenies	biopython	1.88	py315hb246bd9_3	LicenseRef-Biopython
+GI-dgenies	blinker	1.9.0	pyhff2d567_0	MIT
+GI-dgenies	brotli	1.2.1	h505cf86_1	MIT
+GI-dgenies	brotli-bin	1.2.1	h9908984_1	MIT
+GI-dgenies	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-dgenies	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-dgenies	cairo	1.18.6	h9f5ca07_2	LGPL-2.1-only OR MPL-1.1
+GI-dgenies	certifi	2026.11.20	pyhd8ed1ab_0	ISC
+GI-dgenies	charset-normalizer	3.5.3	h1114479_0	MIT
+GI-dgenies	click	8.5.1	pyh5ded981_0	BSD-3-Clause
+GI-dgenies	contourpy	1.4.0	py315h53fa5c0_3	BSD-3-Clause
+GI-dgenies	cpython	3.15.2	py315hd8ed1ab_103	Python-2.0
+GI-dgenies	cycler	0.12.1	pyhcf101f3_2	BSD-3-Clause
+GI-dgenies	dgenies	1.5.0	pyhdfd78af_1	GPL-3
+GI-dgenies	flask	2.3.3	pyhd8ed1ab_0	BSD-3-Clause
+GI-dgenies	font-ttf-dejavu-sans-mono	2.37	hab24e00_0	BSD-3-Clause
+GI-dgenies	font-ttf-inconsolata	3.000	h77eed37_0	OFL-1.1
+GI-dgenies	font-ttf-source-code-pro	2.038	h77eed37_0	OFL-1.1
+GI-dgenies	font-ttf-ubuntu	0.83	h77eed37_4	Ubuntu-font-1.0
+GI-dgenies	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-dgenies	fonts-conda-ecosystem	1	0	BSD-3-Clause
+GI-dgenies	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-dgenies	fonttools	4.69.1	py315h4aa9e2b_1	MIT
+GI-dgenies	freetype	2.15.0	ha770c72_0	GPL-2.0-only OR FTL
+GI-dgenies	fribidi	1.0.18	h7cc23a3_0	LGPL-2.1-or-later
+GI-dgenies	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-dgenies	icu	79.1	py314hb486520_0	MIT
+GI-dgenies	idna	3.20	pyh5ded981_0	BSD-3-Clause
+GI-dgenies	importlib-metadata	10.0.0	pyh5ded981_0	Apache-2.0
+GI-dgenies	intervaltree	3.2.1	pyh5ded981_0	Apache-2.0
+GI-dgenies	isa-l	2.32.1	hb03c661_0	BSD-3-Clause
+GI-dgenies	itsdangerous	2.2.0	pyhd8ed1ab_1	BSD-3-Clause
+GI-dgenies	jinja2	3.1.6	pyhcf101f3_1	BSD-3-Clause
+GI-dgenies	kiwisolver	1.5.1	py315h53fa5c0_5	BSD-3-Clause
+GI-dgenies	lcms2	2.20	h9073bf1_0	MIT
+GI-dgenies	ld_impl_linux-64	2.46.1	bootstrap_ha15bf96_3	GPL-3.0-only
+GI-dgenies	lerc	4.3.0	he78707d_0	Apache-2.0
+GI-dgenies	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-dgenies	libbrotlicommon	1.2.1	h39a168f_1	MIT
+GI-dgenies	libbrotlidec	1.2.1	ha411449_1	MIT
+GI-dgenies	libbrotlienc	1.2.1	h018ffa1_1	MIT
+GI-dgenies	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-dgenies	libdeflate	1.27	h3e2fecd_0	MIT
+GI-dgenies	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-dgenies	libexpat	2.11.0	hd2095e1_0	MIT
+GI-dgenies	libffi	3.7.0	h81df57d_1	MIT
+GI-dgenies	libfreetype	2.15.0	ha770c72_0	GPL-2.0-only OR FTL
+GI-dgenies	libfreetype6	2.15.0	h5e6c136_0	GPL-2.0-only OR FTL
+GI-dgenies	libgcc	16.2.0	ha9f2e26_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libgcc-ng	16.2.0	h69a702a_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libgfortran	16.2.0	h69a702a_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libgfortran5	16.2.0	h6b99dfc_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libglib	2.90.2	hb382ddc_0	LGPL-2.1-or-later
+GI-dgenies	libgomp	16.2.0	he0feb66_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libharfbuzz	15.2.0	h3ca84f1_0	MIT
+GI-dgenies	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-dgenies	libjpeg-turbo	3.2.1	h7cc23a3_0	IJG AND BSD-3-Clause AND Zlib
+GI-dgenies	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-dgenies	liblzma	5.8.3	hb03c661_1	0BSD
+GI-dgenies	libmpdec	4.0.0	hb03c661_2	BSD-2-Clause
+GI-dgenies	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-dgenies	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-dgenies	libraqm	0.11.0	hdfa835b_1	MIT
+GI-dgenies	libsqlite	3.54.1	hf739112_1	blessing
+GI-dgenies	libstdcxx	16.2.0	h934c35e_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libstdcxx-ng	16.2.0	hdf11a46_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-dgenies	libtiff	4.7.2	h57b6509_4	HPND
+GI-dgenies	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-dgenies	libwebp-base	1.6.0	hd42ef1d_1	BSD-3-Clause
+GI-dgenies	libxcb	1.17.0	hb83e432_3	MIT
+GI-dgenies	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-dgenies	markdown	3.11.4	pyh5ded981_0	BSD-3-Clause
+GI-dgenies	markupsafe	3.0.4	py315h4aa9e2b_5	BSD-3-Clause
+GI-dgenies	matplotlib-base	3.11.2	py315hc57e04a_1	PSF-2.0
+GI-dgenies	munkres	1.1.4	pyhd8ed1ab_1	Apache-2.0
+GI-dgenies	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-dgenies	numpy	2.5.5	py315h50affdf_1	BSD-3-Clause
+GI-dgenies	openjpeg	2.5.4	heb1ab33_2	BSD-2-Clause
+GI-dgenies	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-dgenies	packaging	26.4	pyhc364b38_0	Apache-2.0
+GI-dgenies	pbr	7.1.3	pyhd8ed1ab_0	Apache-2.0
+GI-dgenies	pbzip2	1.1.13	h1fcc475_2	pbzip2
+GI-dgenies	pcre2	10.49	h8b3dc9c_0	BSD-3-Clause
+GI-dgenies	pigz	2.8	h421ea60_2	Zlib
+GI-dgenies	pillow	13.0.0	py315hf58cf56_1	HPND
+GI-dgenies	pip	26.3	pyh145f28c_0	MIT
+GI-dgenies	pixman	0.46.4	h54a6638_3	MIT
+GI-dgenies	psutil	7.2.2	py315h55299fc_4	BSD-3-Clause
+GI-dgenies	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-dgenies	pyparsing	3.3.3	pyh5ded981_0	MIT
+GI-dgenies	python	3.15.2	hbb36913_103_cp315	Python-2.0
+GI-dgenies	python-crontab	3.4.0	pyh5ded981_1	LGPL-3.0-only
+GI-dgenies	python-dateutil	4.0.0	pyh5ded981_0	Apache-2.0
+GI-dgenies	python-gil	3.15.2	h4df99d1_103	Python-2.0
+GI-dgenies	python-isal	1.9.1	py315hb246bd9_1	PSF-2.0
+GI-dgenies	python-tzdata	2026.6	pyh5ded981_0	Apache-2.0
+GI-dgenies	python-zlib-ng	1.1.0	py315hffadeb8_1	PSF-2.0
+GI-dgenies	python_abi	3.15	9_cp315	BSD-3-Clause
+GI-dgenies	pyyaml	6.0.3	py315h4aa9e2b_4	MIT
+GI-dgenies	qhull	2020.2	haf43d43_6	LicenseRef-Qhull
+GI-dgenies	requests	2.34.2	pyhcf101f3_0	Apache-2.0
+GI-dgenies	setuptools	84.2.1	pyhe730653_0	MIT
+GI-dgenies	sortedcontainers	2.4.0	pyhd8ed1ab_1	Apache-2.0
+GI-dgenies	tendo	0.2.15	pyh864c0ab_1	BSD
+GI-dgenies	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-dgenies	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-dgenies	urllib3	2.8.0	pyh5ded981_1	MIT
+GI-dgenies	werkzeug	3.1.9	pyh5ded981_0	BSD-3-Clause
+GI-dgenies	xopen	2.1.0	pyh707e725_0	MIT
+GI-dgenies	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-dgenies	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-dgenies	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-dgenies	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-dgenies	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-dgenies	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-dgenies	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-dgenies	yaml	0.2.7	hebe6cf0_0	MIT
+GI-dgenies	zipp	4.1.2	pyh5ded981_0	MIT
+GI-dgenies	zlib-ng	2.3.3	hce19668_1	Zlib
+GI-dgenies	zstd	1.6.0	h5c3369b_0	BSD-3-Clause
+GI-eggnog2	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-eggnog2	aria2	1.36.0	h1e4e653_3	GPL-2.0-only
+GI-eggnog2	biopython	1.88	py311h0d48ccd_3	LicenseRef-Biopython
+GI-eggnog2	boost-cpp	1.74.0	h75c5d50_8	BSL-1.0
+GI-eggnog2	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-eggnog2	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-eggnog2	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-eggnog2	diamond	2.0.15	hb97b32f_1	AGPL-3.0
+GI-eggnog2	easel	0.49	hb6cb901_3	BSD
+GI-eggnog2	eggnog-mapper	2.1.15	pyhdfd78af_1	AGPL-3.0-only
+GI-eggnog2	gawk	5.4.2	h3da4d68_0	GPL-3.0-or-later
+GI-eggnog2	gmp	6.3.0	hfd2156b_3	GPL-2.0-or-later OR LGPL-3.0-or-later
+GI-eggnog2	gsl	2.7	he838d99_0	GPL-3.0-or-later
+GI-eggnog2	hmmer	3.4	h7d74f8d_5	BSD
+GI-eggnog2	icu	70.1	h27087fc_0	MIT
+GI-eggnog2	ld_impl_linux-64	2.46.1	bootstrap_ha15bf96_3	GPL-3.0-only
+GI-eggnog2	libasprintf	1.0	h0e23cf9_1	LGPL-2.1-or-later
+GI-eggnog2	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-eggnog2	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-eggnog2	libexpat	2.11.0	hd2095e1_0	MIT
+GI-eggnog2	libffi	3.7.0	h81df57d_1	MIT
+GI-eggnog2	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libgcc-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libgettextpo	1.0	h0e23cf9_1	GPL-3.0-or-later
+GI-eggnog2	libgfortran	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libgfortran-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libgfortran5	16.2.0	h6b99dfc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-eggnog2	libidn2	2.3.8	h9866765_3	LGPL-2.0-only
+GI-eggnog2	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-eggnog2	liblzma	5.8.5	h7cc23a3_0	0BSD
+GI-eggnog2	liblzma-devel	5.8.5	h7cc23a3_0	0BSD
+GI-eggnog2	libnsl	2.0.1	hb9d3cd8_1	LGPL-2.1-only
+GI-eggnog2	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-eggnog2	libsqlite	3.46.0	hde9e2c9_0	Unlicense
+GI-eggnog2	libssh2	1.11.0	h0841786_0	BSD-3-Clause
+GI-eggnog2	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libstdcxx-ng	16.2.0	hdf11a46_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-eggnog2	libunistring	0.9.10	h8e5327a_3	GPL-3.0-only OR LGPL-3.0-only
+GI-eggnog2	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-eggnog2	libxcrypt	4.4.38	h280c20c_0	LGPL-2.1-or-later
+GI-eggnog2	libxml2	2.10.3	hca2bb57_4	MIT
+GI-eggnog2	libzlib	1.2.13	h4ab18f5_6	Zlib
+GI-eggnog2	mmseqs2	16.747c6	pl5321h6a68c12_0	MIT
+GI-eggnog2	mpfr	4.2.2	ha2cb11d_1	LGPL-3.0-only
+GI-eggnog2	mpi	1.0	openmpi	BSD 3-clause
+GI-eggnog2	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-eggnog2	numpy	2.4.6	py311h2e04523_0	BSD-3-Clause
+GI-eggnog2	openmpi	4.1.6	hc5af2df_101	BSD-3-Clause
+GI-eggnog2	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-eggnog2	packaging	26.4	pyhc364b38_0	Apache-2.0
+GI-eggnog2	perl	5.32.1	10_h7cc23a3_perl5	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-eggnog2	pip	26.3.1	pyh8b19718_0	MIT
+GI-eggnog2	prodigal	2.6.3	h7b50bb2_10	GPL v3
+GI-eggnog2	psutil	7.2.2	py311h194be0f_4	BSD-3-Clause
+GI-eggnog2	python	3.11.9	hb806964_0_cpython	Python-2.0
+GI-eggnog2	python_abi	3.11	9_cp311	BSD-3-Clause
+GI-eggnog2	readline	8.3	h45f7bd0_2	GPL-3.0-only
+GI-eggnog2	setuptools	84.2.1	pyhe730653_0	MIT
+GI-eggnog2	tk	8.6.13	noxft_h4845f30_101	TCL
+GI-eggnog2	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-eggnog2	wget	1.21.4	hda4d442_0	GPL-3.0-or-later
+GI-eggnog2	wheel	0.48.0	pyhd8ed1ab_0	MIT
+GI-eggnog2	xlsxwriter	3.2.9	pyhd8ed1ab_0	BSD-2-Clause
+GI-eggnog2	xz	5.8.5	h82af818_0	0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later
+GI-eggnog2	xz-gpl-tools	5.8.5	h82af818_0	0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later
+GI-eggnog2	xz-tools	5.8.5	h7cc23a3_0	0BSD AND LGPL-2.1-or-later
+GI-eggnog2	zlib	1.2.13	h4ab18f5_6	Zlib
+GI-eggnog2	zstd	1.5.6	ha6fb4c9_0	BSD-3-Clause
+GI-general	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-general	_python_abi3_support	1.0	hd8ed1ab_3	MIT
+GI-general	_x86_64-microarch-level	4	3_sapphirerapids	BSD-3-Clause
+GI-general	about-time	4.2.1	pyhd8ed1ab_1	MIT
+GI-general	alive-progress	3.0.1	pyhd8ed1ab_0	MIT
+GI-general	alsa-lib	1.2.16.1	h7cc23a3_1	LGPL-2.1-or-later
+GI-general	aragorn	1.2.41	h7b50bb2_5	GPLv3
+GI-general	archspec	0.2.6	pyhd8ed1ab_0	MIT OR Apache-2.0
+GI-general	argcomplete	3.9.1	pyh5ded981_0	Apache-2.0
+GI-general	argh	0.31.3	pyhd8ed1ab_1	LGPL-3.0-or-later
+GI-general	aria2	1.37.0	h4e1c2bf_3	GPL-2.0-only
+GI-general	aster	1.25	hc52dbad_1	AGPL-3.0-or-later
+GI-general	augustus	3.5.0	pl5321h57ba348_8	Artistic License
+GI-general	backports.zstd	1.8.1	py312hf114f2f_0	Python-2.0
+GI-general	bakta	1.12.2	pyhdfd78af_0	GPL-3.0-or-later
+GI-general	bamtools	2.5.3	he132191_0	MIT
+GI-general	bbmap	40.05	h09cc210_0	BSD-3-Clause-LBNL
+GI-general	bcftools	1.24	h487d631_1	GPL
+GI-general	bedtools	2.31.1	h13024bc_3	MIT
+GI-general	biopython	1.88	py312h5cc1888_3	LicenseRef-Biopython
+GI-general	blast	2.17.0	hb02a186_1	NCBI-PD
+GI-general	boost-cpp	1.85.0	h3c6214e_4	BSL-1.0
+GI-general	bottle	0.13.5	pyh5ded981_0	MIT
+GI-general	bowtie2	2.5.5	h63e9258_2	GPL-3.0-or-later
+GI-general	brotli	1.2.1	h505cf86_1	MIT
+GI-general	brotli-bin	1.2.1	h9908984_1	MIT
+GI-general	brotli-python	1.2.1	py312he9c40d5_1	MIT
+GI-general	busco	6.1.0	pyhdfd78af_2	MIT
+GI-general	bwa	0.7.19	h577a1d6_1	GPL-3.0-or-later
+GI-general	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-general	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-general	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-general	cairo	1.18.4	h3394656_0	LGPL-2.1-only or MPL-1.1
+GI-general	cdbtools	0.99	h077b44d_12	Public Domain
+GI-general	certifi	2026.11.20	pyhd8ed1ab_0	ISC
+GI-general	charset-normalizer	3.5.3	h1114479_0	MIT
+GI-general	cheroot	11.1.2	pyhcf101f3_1	BSD-3-Clause
+GI-general	cloudpickle	3.1.3	pyh5ded981_0	BSD-3-Clause
+GI-general	clustalw	2.1	hc52dbad_13	LGPL-3.0-or-later
+GI-general	contourpy	1.4.0	py312h9be0db6_3	BSD-3-Clause
+GI-general	cpython	3.12.16	py312hd8ed1ab_0	Python-2.0
+GI-general	curl	8.21.0	hcf29cc6_1	curl
+GI-general	cycler	0.12.1	pyhcf101f3_2	BSD-3-Clause
+GI-general	dendropy	5.1.3	pyhdfd78af_0	BSD-3-Clause
+GI-general	diamond	2.2.8	he361c42_0	GPL-3.0-or-later
+GI-general	dnspython	2.9.2	pyh5ded981_0	ISC
+GI-general	entrez-direct	26.0	h1079eea_0	Public Domain
+GI-general	ete4	4.4.0	py312h5cc1888_2	GPL-3.0-or-later
+GI-general	famsa	2.4.1	h9ee0642_0	GPL-3.0-or-later
+GI-general	fastme	2.1.6.3	h7b50bb2_1	GPL-3.0-only
+GI-general	fasttree	2.2.0	h7b50bb2_1	GPL-2.0-or-later
+GI-general	flye	2.9.7	py312h734f728_0	BSD-3-Clause
+GI-general	font-ttf-dejavu-sans-mono	2.37	hab24e00_0	BSD-3-Clause
+GI-general	font-ttf-inconsolata	3.000	h77eed37_0	OFL-1.1
+GI-general	font-ttf-source-code-pro	2.038	h77eed37_0	OFL-1.1
+GI-general	font-ttf-ubuntu	0.83	h77eed37_4	Ubuntu-font-1.0
+GI-general	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-general	fonts-conda-ecosystem	1	0	BSD-3-Clause
+GI-general	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-general	fonttools	4.69.1	py312h8b7ec3f_1	MIT
+GI-general	freetype	2.15.0	ha770c72_0	GPL-2.0-only OR FTL
+GI-general	gawk	5.4.2	h3da4d68_0	GPL-3.0-or-later
+GI-general	gfatools	0.5.5	h577a1d6_0	MIT
+GI-general	gffcompare	0.12.10	h9948957_0	Artistic License 2.0
+GI-general	gffread	0.12.9	hf426362_0	MIT
+GI-general	gffutils	0.14	pyh106432d_0	MIT
+GI-general	giflib	5.2.2	ha257d8a_1	MIT
+GI-general	gmp	6.3.0	hfd2156b_3	GPL-2.0-or-later OR LGPL-3.0-or-later
+GI-general	grapheme	0.6.0	pyhd8ed1ab_1	MIT
+GI-general	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-general	gsl	2.7	he838d99_0	GPL-3.0-or-later
+GI-general	harfbuzz	12.2.0	h15599e2_0	MIT
+GI-general	hifiasm	0.25.0	h5ca1c30_0	MIT
+GI-general	hisat2	2.2.3	h8471819_1	GPL-3.0-or-later
+GI-general	hmmer	3.4	h7d74f8d_5	BSD
+GI-general	htslib	1.24	ha79157c_0	MIT
+GI-general	icu	75.1	he02047a_0	MIT
+GI-general	idna	3.20	pyh5ded981_0	BSD-3-Clause
+GI-general	importlib-metadata	10.2.0	pyh5ded981_0	Apache-2.0
+GI-general	infernal	1.1.5	pl5321h7b50bb2_4	BSD-3-Clause
+GI-general	interlap	0.2.7	pyh9f0ad1d_0	MIT
+GI-general	iqtree	3.1.4	h8471819_0	GPL-2.0-or-later
+GI-general	isa-l	2.32.1	hb03c661_0	BSD-3-Clause
+GI-general	jaraco.functools	4.6.0	pyhcf101f3_0	MIT
+GI-general	joblib	1.6.0	pyhcf101f3_0	BSD-3-Clause
+GI-general	jsoncpp	1.9.6	hf42df4d_1	LicenseRef-Public-Domain OR MIT
+GI-general	k8	1.2	he8db53b_6	MIT
+GI-general	kernel-headers_linux-64	6.12.0	he073ed8_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-general	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+GI-general	kiwisolver	1.5.1	py312h9be0db6_5	BSD-3-Clause
+GI-general	kmer-jellyfish	2.3.1	py312pl5321hf731ba3_6	GPL-3.0-or-later
+GI-general	kofamscan	1.3.0	hdfd78af_2	MIT License
+GI-general	krb5	1.22.3	hcdfc7bb_1	MIT
+GI-general	lazy-importer	0.1.0	pyh5ded981_0	Apache-2.0
+GI-general	lcms2	2.20	h9073bf1_0	MIT
+GI-general	ld_impl_linux-64	2.46.1	default_hbd61a6d_103	GPL-3.0-only
+GI-general	lerc	4.3.0	he78707d_0	Apache-2.0
+GI-general	libamd	3.3.3	haaf9dc3_7100102	BSD-3-Clause
+GI-general	libasprintf	1.0	h0e23cf9_1	LGPL-2.1-or-later
+GI-general	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-general	libboost	1.85.0	h0ccab89_4	BSL-1.0
+GI-general	libboost-devel	1.85.0	h00ab1b0_4	BSL-1.0
+GI-general	libboost-headers	1.85.0	ha770c72_4	BSL-1.0
+GI-general	libbrotlicommon	1.2.1	h39a168f_1	MIT
+GI-general	libbrotlidec	1.2.1	ha411449_1	MIT
+GI-general	libbrotlienc	1.2.1	h018ffa1_1	MIT
+GI-general	libbtf	2.3.2	h32481e8_7100102	LGPL-2.1-or-later
+GI-general	libcamd	3.3.3	h32481e8_7100102	BSD-3-Clause
+GI-general	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-general	libccolamd	3.3.4	h32481e8_7100102	BSD-3-Clause
+GI-general	libcholmod	5.3.1	h59ddab4_7100102	LGPL-2.1-or-later AND GPL-2.0-or-later AND Apache-2.0
+GI-general	libcolamd	3.3.4	h32481e8_7100102	BSD-3-Clause
+GI-general	libcups	2.3.3	h7a8fb5f_6	Apache-2.0
+GI-general	libcurl	8.21.0	hcf29cc6_1	curl
+GI-general	libcxsparse	4.4.1	h32481e8_7100102	LGPL-2.1-or-later
+GI-general	libdeflate	1.26	h351257e_0	MIT
+GI-general	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-general	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+GI-general	libexpat	2.11.0	hd2095e1_0	MIT
+GI-general	libffi	3.7.0	h81df57d_1	MIT
+GI-general	libfreetype	2.15.0	ha770c72_0	GPL-2.0-only OR FTL
+GI-general	libfreetype6	2.15.0	h5e6c136_0	GPL-2.0-only OR FTL
+GI-general	libgcc	16.2.0	ha9f2e26_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libgcc-ng	16.2.0	h69a702a_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libgettextpo	1.0	h0e23cf9_1	GPL-3.0-or-later
+GI-general	libgfortran	16.2.0	h69a702a_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libgfortran-ng	16.2.0	h69a702a_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libgfortran5	16.2.0	h6b99dfc_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libglib	2.90.1	h569388d_2	LGPL-2.1-or-later
+GI-general	libgomp	16.2.0	he0feb66_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libhwloc	2.12.1	default_h3d81e11_1000	BSD-3-Clause
+GI-general	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-general	libidn2	2.3.8	h9866765_3	LGPL-2.0-only
+GI-general	libjemalloc	5.4.0	hee9eb32_3	BSD-2-Clause
+GI-general	libjpeg-turbo	3.2.1	h7cc23a3_0	IJG AND BSD-3-Clause AND Zlib
+GI-general	libklu	2.3.5	hf24d653_7100102	LGPL-2.1-or-later
+GI-general	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-general	libldl	3.3.2	h32481e8_7100102	LGPL-2.1-or-later
+GI-general	liblzma	5.8.3	hb03c661_1	0BSD
+GI-general	liblzma-devel	5.8.3	hb03c661_1	0BSD
+GI-general	libnghttp2	1.71.0	hc5e5977_0	MIT
+GI-general	libnsl	2.0.1	hb9d3cd8_1	LGPL-2.1-only
+GI-general	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-general	libopenssl-static	3.6.5	h7cc23a3_0	Apache-2.0
+GI-general	libparu	1.0.0	h17147ab_7100102	GPL-3.0-or-later
+GI-general	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-general	libpython	3.12.15	h0c77377_1_cpython	Python-2.0
+GI-general	librbio	4.3.4	h32481e8_7100102	GPL-2.0-or-later
+GI-general	libspex	3.2.3	had10066_7100102	LGPL-2.0-or-later
+GI-general	libspqr	4.3.4	h852d39f_7100102	GPL-2.0-or-later
+GI-general	libsqlite	3.53.4	h0737f62_102	blessing
+GI-general	libssh2	1.11.1	h6154650_2	BSD-3-Clause
+GI-general	libstdcxx	16.2.0	h934c35e_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libstdcxx-ng	16.2.0	hdf11a46_7	GPL-3.0-only WITH GCC-exception-3.1
+GI-general	libsuitesparseconfig	7.10.1	h92d6892_7100102	BSD-3-Clause
+GI-general	libtiff	4.7.2	h6d37cbf_2	HPND
+GI-general	libumfpack	6.3.5	heb53515_7100102	GPL-2.0-or-later
+GI-general	libunistring	0.9.10	hebe6cf0_2	GPL-3.0-only OR LGPL-3.0-only
+GI-general	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-general	libwebp-base	1.6.0	hd42ef1d_1	BSD-3-Clause
+GI-general	libxcb	1.17.0	hb83e432_3	MIT
+GI-general	libxcrypt	4.4.38	h280c20c_0	LGPL-2.1-or-later
+GI-general	libxml2	2.13.9	h04c0eec_0	MIT
+GI-general	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-general	liftoff	1.6.3	pyhdfd78af_0	GPL-3 License
+GI-general	lp_solve	5.5.2.11	hd590300_0	LGPL-2.1-only
+GI-general	mafft	7.526	h4bc722e_0	BSD-3-Clause
+GI-general	markdown-it-py	4.3.0	pyhd8ed1ab_0	MIT
+GI-general	matplotlib-base	3.10.9	py312he3d6523_0	PSF-2.0
+GI-general	mcl	22.282	pl5321h7b50bb2_4	GPL-3.0-only
+GI-general	mcscanx	1.0.0	h9948957_0	BSD-2-Clause
+GI-general	mdurl	0.1.2	pyhd8ed1ab_1	MIT
+GI-general	metaeuk	7.bba0d80	pl5321hd6d6fdc_2	GPL-3
+GI-general	metis	5.1.0	h86e3903_1008	Apache-2.0
+GI-general	minimap2	2.31	h118bc1c_0	MIT
+GI-general	miniprot	0.18	h577a1d6_0	MIT
+GI-general	mmseqs2	20.ae60e	he833c27_0	MIT
+GI-general	more-itertools	11.2.1	pyh5ded981_0	MIT
+GI-general	mpfr	4.2.2	ha2cb11d_1	LGPL-3.0-only
+GI-general	mpi	1.0	openmpi	BSD 3-clause
+GI-general	mummer4	4.0.1	pl5321hc52dbad_1	Artistic License 2.0
+GI-general	munkres	1.1.4	pyhd8ed1ab_1	Apache-2.0
+GI-general	muscle	3.8.1551	h9948957_9	GPL-3.0-only
+GI-general	mysql-connector-c	6.1.11	h659d440_1008	GPL-2.0-only
+GI-general	narwhals	2.30.0	pyh5ded981_0	MIT
+GI-general	ncbi-amrfinderplus	4.2.7	hf69ffd2_0	Public Domain
+GI-general	ncbi-vdb	3.4.1	hd63eeec_0	Public Domain
+GI-general	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-general	networkx	3.7	pyhc364b38_0	BSD-3-Clause
+GI-general	numpy	2.3.5	py312h33ff503_1	BSD-3-Clause
+GI-general	openjdk	25.0.1	h5755bd7_0	GPL-2.0-or-later WITH Classpath-exception-2.0
+GI-general	openjpeg	2.5.4	heb1ab33_2	BSD-2-Clause
+GI-general	openmpi	4.1.6	hc5af2df_101	BSD-3-Clause
+GI-general	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-general	orthofinder	2.5.5	hdfd78af_2	GPLv3
+GI-general	ossuuid	1.6.2	h5888daf_1001	GPL-2.0-or-later
+GI-general	packaging	26.4	pyhc364b38_0	Apache-2.0
+GI-general	pandas	3.1.2	np2py312h91ec553_0	BSD-3-Clause
+GI-general	parallel	20260922	hd8ed1ab_0	CC-BY-SA-4.0 AND GFDL-1.3-or-later AND GPL-3.0-or-later
+GI-general	parasail-python	1.3.4	py312hdf7dc61_6	BSD-3-Clause
+GI-general	pasta	1.9.3	py312h85383db_1	GPL-3.0-or-later
+GI-general	pbzip2	1.1.13	h1fcc475_2	pbzip2
+GI-general	pcre	8.45	h9c3ff4c_0	BSD-3-Clause
+GI-general	pcre2	10.47	h8b3dc9c_1	BSD-3-Clause
+GI-general	perl	5.32.1	10_h7cc23a3_perl5	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-alien-build	2.88	pl5321hab16a5f_0	perl_5
+GI-general	perl-alien-build-plugin-download-gitlab	0.01	pl5321hdfd78af_0	Perl_5
+GI-general	perl-alien-libxml2	0.17	pl5321h577a1d6_1	perl_5
+GI-general	perl-app-cpanminus	1.7048	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-archive-tar	3.14	pl5321hcbfc158_0	Perl_5
+GI-general	perl-business-isbn	3.007	pl5321hd8ed1ab_0	Artistic-2.0
+GI-general	perl-business-isbn-data	20210112.006	pl5321hd8ed1ab_0	Artistic-2.0
+GI-general	perl-capture-tiny	0.48	pl5321ha770c72_1	Artistic-2.0
+GI-general	perl-carp	1.50	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-class-method-modifiers	2.13	pl5321ha770c72_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-common-sense	3.75	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-compress-raw-bzip2	2.214	pl5321hda65f42_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-compress-raw-zlib	2.214	pl5321h4dac143_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-constant	1.33	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-dbi	1.651	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-encode	3.24	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-exporter	5.74	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-exporter-tiny	1.002002	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-extutils-makemaker	7.70	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-ffi-checklib	0.31	pl5321hdfd78af_0	Perl_5
+GI-general	perl-file-chdir	0.1011	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-file-path	2.18	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-file-temp	0.2304	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-file-which	1.24	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-importer	0.026	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-inc-latest	0.500	pl5321ha770c72_0	Apache-2.0
+GI-general	perl-io-compress	2.216	pl5321h503566f_0	Perl_5
+GI-general	perl-io-zlib	1.15	pl5321hdfd78af_1	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-json	4.11	pl5321hdfd78af_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-json-xs	4.04	pl5321h9948957_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-list-moreutils	0.430	pl5321hdfd78af_0	apache_2_0
+GI-general	perl-list-moreutils-xs	0.430	pl5321h7b50bb2_5	apache_2_0
+GI-general	perl-module-build	0.4234	pl5321h707e725_2	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-moo	2.005004	pl5321ha770c72_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-parallel-forkmanager	2.04	pl5321hdfd78af_0	perl_5
+GI-general	perl-parent	0.243	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-path-tiny	0.150	pl5321hd8ed1ab_0	Apache-2.0
+GI-general	perl-pathtools	3.75	pl5321hb9d3cd8_2	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-role-tiny	2.002004	pl5321ha770c72_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-scalar-list-utils	1.70	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-scope-guard	0.21	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-storable	3.15	pl5321hb9d3cd8_2	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-sub-info	0.002	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-sub-quote	2.006006	pl5321ha770c72_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-term-table	0.028	pl5321hdfd78af_0	perl_5
+GI-general	perl-test-fatal	0.016	pl5321ha770c72_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-test2-suite	0.000163	pl5321hdfd78af_0	perl_5
+GI-general	perl-try-tiny	0.31	pl5321ha770c72_0	MIT
+GI-general	perl-types-serialiser	1.01	pl5321hdfd78af_0	perl_5
+GI-general	perl-uri	5.40	pl5321h707e725_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-xml-libxml	2.0210	pl5321hf886d80_0	Perl
+GI-general	perl-xml-namespacesupport	1.12	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-xml-sax	1.02	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-xml-sax-base	1.09	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-general	perl-yaml	1.30	pl5321hdfd78af_0	perl_5
+GI-general	pigz	2.8	h421ea60_2	Zlib
+GI-general	piler-cr	1.06	hd63eeec_7	Public Domain
+GI-general	pillow	13.0.0	py312h38079b3_1	HPND
+GI-general	pip	26.3	pyh8b19718_0	MIT
+GI-general	pixman	0.46.4	h54a6638_3	MIT
+GI-general	pplacer	1.1.alpha19	h9ee0642_2	GPL-3.0
+GI-general	prank	251117	hd63eeec_0	GPL-3.0-or-later
+GI-general	prodigal	2.6.3	h577a1d6_11	GPL-3.0-or-later
+GI-general	psutil	7.2.2	py312h1b36aeb_4	BSD-3-Clause
+GI-general	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-general	pycirclize	1.10.1	pyhd8ed1ab_0	MIT
+GI-general	pyfaidx	0.9.4	pyhdfd78af_0	BSD
+GI-general	pygments	2.21.0	pyhcf101f3_0	BSD-2-Clause
+GI-general	pyhmmer	0.12.3	py312hfabe715_0	MIT
+GI-general	pymongo	4.20.2	py312h1064dfc_0	Apache-2.0
+GI-general	pyparsing	3.3.3	pyh5ded981_0	MIT
+GI-general	pyrodigal	3.7.1	py312h247cb63_1	GPL-3.0-or-later
+GI-general	pysam	0.24.0	py312hf5ad864_1	MIT
+GI-general	python	3.12.15	h5f976f7_1_cpython	Python-2.0
+GI-general	python-dateutil	4.0.0	pyh5ded981_0	Apache-2.0
+GI-general	python-gil	3.12.16	hd8ed1ab_0	Python-2.0
+GI-general	python-isal	1.9.1	py312h5cc1888_1	PSF-2.0
+GI-general	python-tzdata	2026.6	pyh5ded981_0	Apache-2.0
+GI-general	python-zlib-ng	1.1.0	py312h6c48b0b_1	PSF-2.0
+GI-general	python_abi	3.12	9_cp312	BSD-3-Clause
+GI-general	pyvcf3	1.0.4	py312h0fa9677_0	BSD-3-Clause
+GI-general	pyyaml	6.0.3	py312h8b7ec3f_4	MIT
+GI-general	qhull	2020.2	haf43d43_6	LicenseRef-Qhull
+GI-general	raxml	8.2.13	h7b50bb2_3	GPL
+GI-general	raxml-ng	2.0.3	h870a6a7_0	AGPL-3.0-or-later
+GI-general	readline	8.3	hd6e31c0_1	GPL-3.0-only
+GI-general	requests	2.34.2	pyhcf101f3_0	Apache-2.0
+GI-general	rich	15.0.0	pyhcf101f3_0	MIT
+GI-general	ruby	3.4.13	h462e025_0	BSD-2-Clause
+GI-general	salmon	1.10.3	haf24da9_3	GPL-3.0-or-later
+GI-general	samtools	1.24	h9dcdb79_1	MIT
+GI-general	scikit-learn	1.9.1	np2py312h91ec553_1	BSD-3-Clause
+GI-general	scipy	1.18.1	py312he827f4e_4	BSD-3-Clause
+GI-general	sepp	4.5.5	pyhdfd78af_4	GPL-3.0-or-later
+GI-general	seqkit	2.14.0	hb192632_0	MIT
+GI-general	setuptools	84.2.1	pyhe730653_0	MIT
+GI-general	simplejson	4.3.0	py312h1b36aeb_0	Apache-2.0
+GI-general	six	1.17.0	pyhe01879c_1	MIT
+GI-general	sqlite	3.53.4	h6e79ffa_102	blessing
+GI-general	sra-tools	3.4.1	2_linux_64	Public Domain
+GI-general	stringtie	3.0.3	h29c0135_0	MIT
+GI-general	suitesparse	7.10.1	ha0f6916_7100102	LGPL-2.1-or-later AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0
+GI-general	sysroot_linux-64	2.39	hc4b9eeb_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-general	tar	1.35	h3b78370_0	GPL-3.0-or-later
+GI-general	tbb	2022.3.0	h8d10470_1	Apache-2.0
+GI-general	threadpoolctl	3.8.0	pyhc455866_0	BSD-3-Clause
+GI-general	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-general	trnascan-se	2.0.13	pl5321hab16a5f_0	GPL-3.0-or-later
+GI-general	typing_extensions	4.16.0	pyhcf101f3_0	PSF-2.0
+GI-general	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-general	ucsc-fatotwobit	482	hdc0a859_0	Varies; see https://genome.ucsc.edu/license
+GI-general	ucsc-twobitinfo	482	hdc0a859_0	Varies; see https://genome.ucsc.edu/license
+GI-general	ucsc-wigtobigwig	482	hdc0a859_1	Varies; see https://genome.ucsc.edu/license
+GI-general	ujson	6.1.0	py312h80505a6_1	BSD-3-Clause
+GI-general	unicodedata2	18.0.0	py312h5cc1888_2	Apache-2.0
+GI-general	urllib3	2.8.0	pyh5ded981_1	MIT
+GI-general	velvet	1.2.10	h577a1d6_9	GPL-2.0-only
+GI-general	wget	1.25.0	h653f8fd_1	GPL-3.0-or-later
+GI-general	wheel	0.48.0	pyhd8ed1ab_0	MIT
+GI-general	xopen	2.1.0	pyh707e725_0	MIT
+GI-general	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-general	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-general	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-general	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-general	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-general	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-general	xorg-libxfixes	6.0.2	h7cc23a3_1	MIT
+GI-general	xorg-libxi	1.8.4	h7cc23a3_0	MIT
+GI-general	xorg-libxrandr	1.5.5	h7cc23a3_1	MIT
+GI-general	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-general	xorg-libxt	1.3.1	h7cc23a3_1	MIT
+GI-general	xorg-libxtst	1.2.6	h7cc23a3_0	MIT
+GI-general	xz	5.8.3	ha02ee65_1	0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later
+GI-general	xz-gpl-tools	5.8.3	ha02ee65_1	0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later
+GI-general	xz-tools	5.8.3	hb03c661_1	0BSD AND LGPL-2.1-or-later
+GI-general	yaggo	1.5.10	hdfd78af_1	GPL-3.0
+GI-general	yahs	1.2.2	h577a1d6_1	MIT
+GI-general	yaml	0.2.7	hebe6cf0_0	MIT
+GI-general	zipp	4.1.2	pyh5ded981_0	MIT
+GI-general	zlib	1.3.2	hc0fcb76_4	Zlib
+GI-general	zlib-ng	2.3.3	hce19668_1	Zlib
+GI-general	zstd	1.5.7	hb78ec9c_7	BSD-3-Clause
+GI-genomescope	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-genomescope	_r-mutex	1.0.1	anacondar_1	BSD
+GI-genomescope	binutils_impl_linux-64	2.46.1	bootstrap_h59bd682_3	GPL-3.0-only
+GI-genomescope	binutils_linux-64	2.46.1	bootstrap_h4852527_3	GPL-3.0-only
+GI-genomescope	bwidget	1.10.1	hfc2019e_3	TCL
+GI-genomescope	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-genomescope	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-genomescope	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-genomescope	cairo	1.18.6	h9f5ca07_3	LGPL-2.1-only OR MPL-1.1
+GI-genomescope	curl	8.24.0	h4c5f8ca_0	curl
+GI-genomescope	font-ttf-dejavu-sans-mono	2.37	hc364b38_1	BSD-3-Clause
+GI-genomescope	font-ttf-inconsolata	3.000	hc364b38_1	OFL-1.1
+GI-genomescope	font-ttf-source-code-pro	2.038	hc364b38_1	OFL-1.1
+GI-genomescope	font-ttf-ubuntu	0.83	hc364b38_5	Ubuntu-font-1.0
+GI-genomescope	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-genomescope	fonts-conda-ecosystem	1	hc364b38_1	BSD-3-Clause
+GI-genomescope	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-genomescope	fribidi	1.0.18	h7cc23a3_0	LGPL-2.1-or-later
+GI-genomescope	gcc_impl_linux-64	16.2.0	hf10c6be_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	gcc_linux-64	16.2.0	h0ab548f_4	BSD-3-Clause
+GI-genomescope	genomescope2	2.1.0	py313r44hdfd78af_0	Apache-2.0
+GI-genomescope	gfortran_impl_linux-64	16.2.0	hf930d89_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-genomescope	gsl	2.8	h3cd6761_2	GPL-3.0-or-later
+GI-genomescope	gxx_impl_linux-64	16.2.0	h0d273dc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	gxx_linux-64	16.2.0	h223162a_4	BSD-3-Clause
+GI-genomescope	icu	79.1	py314hb486520_0	MIT
+GI-genomescope	kernel-headers_linux-64	6.12.0	he073ed8_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-genomescope	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+GI-genomescope	kmer-jellyfish	2.3.1	h4ac6f70_2	GPL-3.0-or-later
+GI-genomescope	krb5	1.22.3	hcdfc7bb_1	MIT
+GI-genomescope	ld_impl_linux-64	2.46.1	bootstrap_ha15bf96_3	GPL-3.0-only
+GI-genomescope	lerc	4.3.0	he78707d_0	Apache-2.0
+GI-genomescope	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-genomescope	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-genomescope	libcurl	8.24.0	h4c5f8ca_0	curl
+GI-genomescope	libdeflate	1.27	h3e2fecd_0	MIT
+GI-genomescope	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-genomescope	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+GI-genomescope	libexpat	2.11.0	hd2095e1_0	MIT
+GI-genomescope	libffi	3.7.0	h81df57d_1	MIT
+GI-genomescope	libfreetype	2.15.0	hfc2019e_1	GPL-2.0-only OR FTL
+GI-genomescope	libfreetype6	2.15.0	h287fe76_1	GPL-2.0-only OR FTL
+GI-genomescope	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libgcc-devel_linux-64	16.2.0	he3ce08f_108	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libgcc-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libgfortran	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libgfortran5	16.2.0	h6b99dfc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libglib	2.90.2	hb382ddc_0	LGPL-2.1-or-later
+GI-genomescope	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libharfbuzz	15.2.0	h3ca84f1_1	MIT
+GI-genomescope	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-genomescope	libjpeg-turbo	3.2.2	hebe6cf0_1	IJG AND BSD-3-Clause AND Zlib
+GI-genomescope	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-genomescope	liblzma	5.8.5	h7cc23a3_0	0BSD
+GI-genomescope	libmpdec	4.0.0	hb03c661_2	BSD-2-Clause
+GI-genomescope	libnghttp2	1.71.0	hc5e5977_1	MIT
+GI-genomescope	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-genomescope	libpango	1.58.3	hce4e988_1	LGPL-2.1-or-later
+GI-genomescope	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-genomescope	libpsl	0.23.1	h7fe8442_4	MIT
+GI-genomescope	libpython	3.13.18	hd51c5da_101_cp313	Python-2.0
+GI-genomescope	libsanitizer	16.2.0	h3048135_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libsqlite	3.55.0	hf739112_0	blessing
+GI-genomescope	libssh2	1.11.1	h1814cea_3	BSD-3-Clause
+GI-genomescope	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libstdcxx-devel_linux-64	16.2.0	h86e191b_108	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libstdcxx-ng	16.2.0	hdf11a46_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-genomescope	libtiff	4.7.2	h57b6509_4	HPND
+GI-genomescope	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-genomescope	libwebp-base	1.6.0	hd42ef1d_1	BSD-3-Clause
+GI-genomescope	libxcb	1.17.0	hb83e432_3	MIT
+GI-genomescope	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-genomescope	make	4.4.1	h1114479_4	GPL-3.0-or-later
+GI-genomescope	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-genomescope	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-genomescope	pcre2	10.49	h8b3dc9c_0	BSD-3-Clause
+GI-genomescope	pip	26.3.1	pyh145f28c_0	MIT
+GI-genomescope	pixman	0.46.4	h54a6638_3	MIT
+GI-genomescope	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-genomescope	python	3.13.18	hf47f18c_101_cp313	Python-2.0
+GI-genomescope	python_abi	3.13	9_cp313	BSD-3-Clause
+GI-genomescope	r-argparse	2.3.3	r44hacb3a79_0	GPL-2.0-or-later
+GI-genomescope	r-base	4.4.3	h06db8f6_16	GPL-2.0-or-later
+GI-genomescope	r-findpython	1.0.9	r44hc72bb7e_1	MIT
+GI-genomescope	r-jsonlite	2.0.0	r44h54b55ab_1	MIT
+GI-genomescope	r-minpack.lm	1.2_4	r44ha0a88a1_2	GPL-3.0-only
+GI-genomescope	r-r6	2.6.1	r44hc72bb7e_1	MIT
+GI-genomescope	readline	8.3	h45f7bd0_2	GPL-3.0-only
+GI-genomescope	sed	4.10	h529d415_1	GPL-3.0-only
+GI-genomescope	sysroot_linux-64	2.39	hc4b9eeb_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-genomescope	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-genomescope	tktable	2.10	h0eb2ad0_11	TCL
+GI-genomescope	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-genomescope	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-genomescope	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-genomescope	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-genomescope	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-genomescope	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-genomescope	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-genomescope	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-genomescope	xorg-libxt	1.3.1	h7cc23a3_1	MIT
+GI-genomescope	zstd	1.6.0	h5c3369b_0	BSD-3-Clause
+GI-hic	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-hic	_python_abi3_support	1.0	hd8ed1ab_3	MIT
+GI-hic	bioframe	0.8.0	pyhdfd78af_0	MIT
+GI-hic	biopython	1.88	py312h5cc1888_3	LicenseRef-Biopython
+GI-hic	brotli	1.2.1	h505cf86_1	MIT
+GI-hic	brotli-bin	1.2.1	h9908984_1	MIT
+GI-hic	bwa	0.7.19	h577a1d6_1	GPL-3.0-or-later
+GI-hic	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-hic	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-hic	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-hic	cairo	1.18.6	h9f5ca07_3	LGPL-2.1-only OR MPL-1.1
+GI-hic	certifi	2026.11.20	pyhd8ed1ab_0	ISC
+GI-hic	charset-normalizer	3.5.3	h1114479_0	MIT
+GI-hic	click	8.5.1	pyh5ded981_0	BSD-3-Clause
+GI-hic	contourpy	1.3.3	py312h0a2e395_4	BSD-3-Clause
+GI-hic	coreutils	9.12	hebe6cf0_0	GPL-3.0-or-later
+GI-hic	cpython	3.12.16	py312hd8ed1ab_0	Python-2.0
+GI-hic	cycler	0.12.1	pyhcf101f3_2	BSD-3-Clause
+GI-hic	cytoolz	1.2.0	py312h1b36aeb_0	BSD-3-Clause
+GI-hic	font-ttf-dejavu-sans-mono	2.37	hc364b38_1	BSD-3-Clause
+GI-hic	font-ttf-inconsolata	3.000	hc364b38_1	OFL-1.1
+GI-hic	font-ttf-source-code-pro	2.038	hc364b38_1	OFL-1.1
+GI-hic	font-ttf-ubuntu	0.83	hc364b38_5	Ubuntu-font-1.0
+GI-hic	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-hic	fonts-conda-ecosystem	1	hc364b38_1	BSD-3-Clause
+GI-hic	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-hic	fonttools	4.69.1	py312h8b7ec3f_1	MIT
+GI-hic	freetype	2.15.0	h83a4d98_1	GPL-2.0-only OR FTL
+GI-hic	fribidi	1.0.18	h7cc23a3_0	LGPL-2.1-or-later
+GI-hic	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-hic	htslib	1.24	ha79157c_0	MIT
+GI-hic	icu	79.1	py314hb486520_0	MIT
+GI-hic	idna	3.22	pyh5ded981_0	BSD-3-Clause
+GI-hic	importlib-metadata	10.2.0	pyh5ded981_0	Apache-2.0
+GI-hic	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+GI-hic	kiwisolver	1.5.1	py312h9be0db6_5	BSD-3-Clause
+GI-hic	krb5	1.22.3	hcdfc7bb_1	MIT
+GI-hic	lazy-importer	0.1.0	pyh5ded981_0	Apache-2.0
+GI-hic	lcms2	2.20	h9073bf1_0	MIT
+GI-hic	ld_impl_linux-64	2.46.1	bootstrap_ha15bf96_3	GPL-3.0-only
+GI-hic	lerc	4.3.0	he78707d_0	Apache-2.0
+GI-hic	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-hic	libbrotlicommon	1.2.1	h39a168f_1	MIT
+GI-hic	libbrotlidec	1.2.1	ha411449_1	MIT
+GI-hic	libbrotlienc	1.2.1	h018ffa1_1	MIT
+GI-hic	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-hic	libcurl	8.24.0	h4c5f8ca_0	curl
+GI-hic	libdeflate	1.26	h351257e_0	MIT
+GI-hic	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-hic	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+GI-hic	libexpat	2.11.0	hd2095e1_0	MIT
+GI-hic	libffi	3.7.0	h81df57d_1	MIT
+GI-hic	libfreetype	2.15.0	hfc2019e_1	GPL-2.0-only OR FTL
+GI-hic	libfreetype6	2.15.0	h287fe76_1	GPL-2.0-only OR FTL
+GI-hic	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libgcc-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libgfortran	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libgfortran5	16.2.0	h6b99dfc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libglib	2.90.2	hb382ddc_0	LGPL-2.1-or-later
+GI-hic	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libharfbuzz	15.2.0	h3ca84f1_1	MIT
+GI-hic	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-hic	libjpeg-turbo	3.2.2	hebe6cf0_1	IJG AND BSD-3-Clause AND Zlib
+GI-hic	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-hic	liblzma	5.8.5	h7cc23a3_0	0BSD
+GI-hic	libnghttp2	1.71.0	hc5e5977_1	MIT
+GI-hic	libnsl	2.0.1	hb9d3cd8_1	LGPL-2.1-only
+GI-hic	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-hic	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-hic	libpsl	0.23.1	h7fe8442_4	MIT
+GI-hic	libpython	3.12.16	ha57cdbe_0_cpython	Python-2.0
+GI-hic	libraqm	0.11.0	h0dfe367_1	MIT
+GI-hic	libsqlite	3.55.0	hf739112_0	blessing
+GI-hic	libssh2	1.11.1	h1814cea_3	BSD-3-Clause
+GI-hic	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libstdcxx-ng	16.2.0	hdf11a46_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-hic	libtiff	4.7.2	h0787c44_3	HPND
+GI-hic	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-hic	libwebp-base	1.6.0	hd42ef1d_1	BSD-3-Clause
+GI-hic	libxcb	1.17.0	hb83e432_3	MIT
+GI-hic	libxcrypt	4.4.38	h280c20c_0	LGPL-2.1-or-later
+GI-hic	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-hic	lz4-c	1.11.1	hee9eb32_0	BSD-2-Clause
+GI-hic	matplotlib-base	3.11.2	py312hfe9aac7_2	PSF-2.0
+GI-hic	munkres	1.1.4	pyhd8ed1ab_1	Apache-2.0
+GI-hic	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-hic	numpy	1.26.4	py312heda63a1_0	BSD-3-Clause
+GI-hic	openjpeg	2.5.4	heb1ab33_2	BSD-2-Clause
+GI-hic	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-hic	packaging	26.4	pyhc364b38_0	Apache-2.0
+GI-hic	pairix	0.3.9	py312h9639c01_1	MIT
+GI-hic	pairtools	1.1.3	py312h5219090_0	MIT
+GI-hic	pandas	3.0.6	np2py312h91ec553_0	BSD-3-Clause
+GI-hic	pbgzip	2016.08.04	h48c0b05_7	MIT/Expat
+GI-hic	pcre2	10.49	h8b3dc9c_0	BSD-3-Clause
+GI-hic	perl	5.44.0	1_h7cc23a3_perl5	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-hic	pillow	13.0.0	py312h38079b3_1	HPND
+GI-hic	pip	26.3.1	pyh8b19718_0	MIT
+GI-hic	pixman	0.46.4	h54a6638_3	MIT
+GI-hic	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-hic	pyfaidx	0.9.4	pyhdfd78af_0	BSD
+GI-hic	pyparsing	3.3.4	pyh5ded981_0	MIT
+GI-hic	pysam	0.23.3	py312hf5ad864_3	MIT
+GI-hic	python	3.12.16	h5f976f7_0_cpython	Python-2.0
+GI-hic	python-dateutil	4.0.0	pyh5ded981_0	Apache-2.0
+GI-hic	python-gil	3.12.16	hd8ed1ab_0	Python-2.0
+GI-hic	python-tzdata	2026.6	pyh5ded981_0	Apache-2.0
+GI-hic	python_abi	3.12	9_cp312	BSD-3-Clause
+GI-hic	pyvcf3	1.0.4	py312h0fa9677_0	BSD-3-Clause
+GI-hic	pyyaml	6.0.5	py312h8b7ec3f_0	MIT
+GI-hic	qhull	2020.2	haf43d43_6	LicenseRef-Qhull
+GI-hic	readline	8.3	h45f7bd0_2	GPL-3.0-only
+GI-hic	requests	2.34.2	pyhcf101f3_0	Apache-2.0
+GI-hic	samtools	1.24	h9dcdb79_1	MIT
+GI-hic	scipy	1.17.1	py312h54fa4ab_1	BSD-3-Clause
+GI-hic	setuptools	84.2.1	pyhe730653_0	MIT
+GI-hic	six	1.17.0	pyhe01879c_1	MIT
+GI-hic	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-hic	toolz	1.2.0	pyh5ded981_0	BSD-3-Clause
+GI-hic	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-hic	unicodedata2	18.0.0	py312h5cc1888_2	Apache-2.0
+GI-hic	urllib3	2.8.1	pyh5ded981_0	MIT
+GI-hic	wheel	0.48.0	pyhd8ed1ab_0	MIT
+GI-hic	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-hic	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-hic	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-hic	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-hic	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-hic	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-hic	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-hic	yahs	1.2.2	h577a1d6_1	MIT
+GI-hic	yaml	0.2.7	hebe6cf0_0	MIT
+GI-hic	zipp	4.1.2	pyh5ded981_0	MIT
+GI-hic	zlib-ng	2.3.3	hce19668_1	Zlib
+GI-hic	zstd	1.6.0	h5c3369b_0	BSD-3-Clause
+GI-muscle5	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-muscle5	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-muscle5	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-muscle5	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-muscle5	muscle	5.3	h9948957_3	GPL-3.0-only
+GI-repeat	_openmp_mutex	4.5	20_gnu	BSD-3-Clause
+GI-repeat	aria2	1.37.0	h4b33fff_4	GPL-2.0-only
+GI-repeat	aws-c-auth	1.0.4	h08ce118_2	Apache-2.0
+GI-repeat	aws-c-cal	1.0.0	hcf7459e_2	Apache-2.0
+GI-repeat	aws-c-common	1.0.7	hebe6cf0_1	Apache-2.0
+GI-repeat	aws-c-compression	1.0.0	ha404f16_2	Apache-2.0
+GI-repeat	aws-c-http	1.2.0	hb7dfbc4_0	Apache-2.0
+GI-repeat	aws-c-io	1.1.4	h7c2bdf1_2	Apache-2.0
+GI-repeat	aws-c-s3	1.5.3	hc414f84_0	Apache-2.0
+GI-repeat	aws-c-sdkutils	1.0.1	ha404f16_1	Apache-2.0
+GI-repeat	aws-checksums	1.0.1	ha404f16_2	Apache-2.0
+GI-repeat	bath	2.0.0rc7	hab16a5f_0	BSD-3-Clause
+GI-repeat	bzip2	1.0.8	hda65f42_10	bzip2-1.0.6
+GI-repeat	c-ares	1.34.9	hebe6cf0_0	MIT
+GI-repeat	ca-certificates	2026.11.20	hbd8a1cb_0	ISC
+GI-repeat	cached-property	2.0.1	pyhcf101f3_0	BSD-3-Clause
+GI-repeat	cached_property	2.0.1	pyhcf101f3_0	BSD-3-Clause
+GI-repeat	cairo	1.18.6	h9f5ca07_3	LGPL-2.1-only OR MPL-1.1
+GI-repeat	cd-hit	4.8.1	h5ca1c30_13	GPL-2.0-or-later
+GI-repeat	entrez-direct	25.3	he881be0_0	Public Domain
+GI-repeat	famdb	3.0.0	hdfd78af_0	CC0-1.0
+GI-repeat	font-ttf-dejavu-sans-mono	2.37	hc364b38_1	BSD-3-Clause
+GI-repeat	font-ttf-inconsolata	3.000	hc364b38_1	OFL-1.1
+GI-repeat	font-ttf-source-code-pro	2.038	hc364b38_1	OFL-1.1
+GI-repeat	font-ttf-ubuntu	0.83	hc364b38_5	Ubuntu-font-1.0
+GI-repeat	fontconfig	2.18.4	h4db4eae_0	MIT
+GI-repeat	fonts-conda-ecosystem	1	hc364b38_1	BSD-3-Clause
+GI-repeat	fonts-conda-forge	1	hc364b38_1	BSD-3-Clause
+GI-repeat	freetype	2.15.0	h83a4d98_1	GPL-2.0-only OR FTL
+GI-repeat	fribidi	1.0.18	h7cc23a3_0	LGPL-2.1-or-later
+GI-repeat	gawk	5.4.2	h3da4d68_0	GPL-3.0-or-later
+GI-repeat	genometools-genometools	1.6.6	py311h21ec246_1	BSD
+GI-repeat	gettext	1.0	h0e23cf9_1	LGPL-2.1-or-later AND GPL-3.0-or-later
+GI-repeat	gettext-tools	1.0	h3f4dcc1_1	GPL-3.0-or-later
+GI-repeat	gmp	6.3.0	hfd2156b_3	GPL-2.0-or-later OR LGPL-3.0-or-later
+GI-repeat	graphite2	1.3.15	h54a6638_1	LGPL-2.0-or-later
+GI-repeat	gsl	2.7	he838d99_0	GPL-3.0-or-later
+GI-repeat	gzip	1.15	h7cc23a3_0	GPL-3.0-or-later
+GI-repeat	h5py	3.16.0	nompi_py311h73d0c7d_105	BSD-3-Clause
+GI-repeat	hdf5	2.2.0	nompi_h918fce0_103	BSD-3-Clause
+GI-repeat	hmmer	3.4	h7d74f8d_5	BSD
+GI-repeat	icu	79.1	py314hb486520_0	MIT
+GI-repeat	json-c	0.19	hebe6cf0_1	MIT
+GI-repeat	k8	1.2	he8db53b_6	MIT
+GI-repeat	kernel-headers_linux-64	6.12.0	he073ed8_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-repeat	keyutils	1.6.3	h7cc23a3_1	LGPL-2.1-or-later
+GI-repeat	krb5	1.22.3	hcdfc7bb_1	MIT
+GI-repeat	ld_impl_linux-64	2.46.1	default_hbd61a6d_103	GPL-3.0-only
+GI-repeat	libaec	1.1.8	h659bb9a_1	BSD-2-Clause
+GI-repeat	libasprintf	1.0	h0e23cf9_1	LGPL-2.1-or-later
+GI-repeat	libasprintf-devel	1.0	h0e23cf9_1	LGPL-2.1-or-later
+GI-repeat	libblas	3.11.0	12_h4a7cf45_openblas	BSD-3-Clause
+GI-repeat	libcblas	3.11.0	12_h0358290_openblas	BSD-3-Clause
+GI-repeat	libcurl	8.23.0	ha042cf0_0	curl
+GI-repeat	libedit	3.1.20260512	pl5321h373387f_0	BSD-2-Clause
+GI-repeat	libev	4.33	h280c20c_3	BSD-2-Clause OR GPL-2.0-or-later
+GI-repeat	libexpat	2.11.0	hd2095e1_0	MIT
+GI-repeat	libffi	3.7.0	h81df57d_1	MIT
+GI-repeat	libfreetype	2.15.0	hfc2019e_1	GPL-2.0-only OR FTL
+GI-repeat	libfreetype6	2.15.0	h287fe76_1	GPL-2.0-only OR FTL
+GI-repeat	libgcc	16.2.0	ha9f2e26_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libgcc-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libgettextpo	1.0	h0e23cf9_1	GPL-3.0-or-later
+GI-repeat	libgettextpo-devel	1.0	h0e23cf9_1	GPL-3.0-or-later
+GI-repeat	libgfortran	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libgfortran-ng	16.2.0	h69a702a_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libgfortran5	16.2.0	h6b99dfc_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libglib	2.90.2	hb382ddc_0	LGPL-2.1-or-later
+GI-repeat	libgomp	16.2.0	he0feb66_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libharfbuzz	15.2.0	h3ca84f1_1	MIT
+GI-repeat	libharfbuzz-devel	15.2.0	h3ca84f1_1	MIT
+GI-repeat	libiconv	1.18	h0cb94f2_3	LGPL-2.1-only
+GI-repeat	libidn2	2.3.8	h836dfbd_4	LGPL-2.0-only
+GI-repeat	liblapack	3.11.0	12_h47877c9_openblas	BSD-3-Clause
+GI-repeat	liblzma	5.8.5	h7cc23a3_0	0BSD
+GI-repeat	libnghttp2	1.71.0	hc5e5977_1	MIT
+GI-repeat	libnsl	2.0.1	hb9d3cd8_1	LGPL-2.1-only
+GI-repeat	libopenblas	0.3.34	pthreads_hf13c14d_2	BSD-3-Clause
+GI-repeat	libpango	1.58.3	hce4e988_1	LGPL-2.1-or-later
+GI-repeat	libpango-devel	1.58.3	h0fe65e7_1	LGPL-2.1-or-later
+GI-repeat	libpng	1.6.59	h922cc85_0	zlib-acknowledgement
+GI-repeat	libpsl	0.23.1	h7fe8442_4	MIT
+GI-repeat	libpython	3.11.18	ha57cdbe_0_cpython	Python-2.0
+GI-repeat	libsqlite	3.55.0	hf739112_0	blessing
+GI-repeat	libssh2	1.11.1	h1814cea_3	BSD-3-Clause
+GI-repeat	libstdcxx	16.2.0	h934c35e_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libstdcxx-ng	16.2.0	hdf11a46_8	GPL-3.0-only WITH GCC-exception-3.1
+GI-repeat	libunistring	1.5	hcfc3c73_1	GPL-3.0-only OR LGPL-3.0-only
+GI-repeat	libuuid	2.42.4	hcfc3c73_1	BSD-3-Clause
+GI-repeat	libxcb	1.17.0	hb83e432_3	MIT
+GI-repeat	libxcrypt	4.4.38	h280c20c_0	LGPL-2.1-or-later
+GI-repeat	libxml2-16	2.15.4	h8e18bcb_2	MIT
+GI-repeat	libxml2	2.15.4	he62e462_2	MIT
+GI-repeat	libzlib	1.3.2	hc0fcb76_4	Zlib
+GI-repeat	ltr_retriever	3.0.8	hdfd78af_0	GPL-3.0-or-later
+GI-repeat	mafft	7.526	h4bc722e_0	BSD-3-Clause
+GI-repeat	minimap2	2.31	h118bc1c_0	MIT
+GI-repeat	mmseqs2	20.ae60e	he833c27_0	MIT
+GI-repeat	mpfr	4.2.2	ha2cb11d_1	LGPL-3.0-only
+GI-repeat	mpi	1.0	openmpi	BSD 3-clause
+GI-repeat	mysql-connector-c	6.1.11	h659d440_1008	GPL-2.0-only
+GI-repeat	nail	0.8.0	hab7d0fd_0	BSD-3-Clause
+GI-repeat	ncbi-vdb	3.4.1	hd63eeec_0	Public Domain
+GI-repeat	ncurses	6.6	hdb14827_1	X11 AND BSD-3-Clause
+GI-repeat	ninja-nj	1.00	h9948957_1	MIT
+GI-repeat	nseg	1.0.1	h7b50bb2_6	Public Domain
+GI-repeat	numpy	2.4.6	py311h2e04523_0	BSD-3-Clause
+GI-repeat	openmpi	4.1.6	hc5af2df_101	BSD-3-Clause
+GI-repeat	openssl	3.6.5	h781a0a9_0	Apache-2.0
+GI-repeat	packaging	26.4	pyhc364b38_0	Apache-2.0
+GI-repeat	pango	1.58.3	h486456e_1	LGPL-2.1-or-later
+GI-repeat	pcre2	10.49	h8b3dc9c_0	BSD-3-Clause
+GI-repeat	perl	5.32.1	10_h7cc23a3_perl5	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-archive-tar	3.14	pl5321hcbfc158_0	Perl_5
+GI-repeat	perl-b-cow	0.007	pl5321hb9d3cd8_1	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-base	2.23	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-business-isbn	3.007	pl5321hd8ed1ab_0	Artistic-2.0
+GI-repeat	perl-business-isbn-data	20210112.006	pl5321hd8ed1ab_0	Artistic-2.0
+GI-repeat	perl-carp	1.50	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-clone	0.46	pl5321hb9d3cd8_1	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-common-sense	3.75	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-compress-raw-bzip2	2.214	pl5321hda65f42_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-compress-raw-zlib	2.214	pl5321h4dac143_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-constant	1.33	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-data-dump	1.28	pl5321hab16a5f_0	perl_5
+GI-repeat	perl-devel-size	0.87	pl5321h87e0c26_0	perl_5
+GI-repeat	perl-digest-hmac	1.05	pl5321hdfd78af_0	Perl_5
+GI-repeat	perl-digest-md5	2.59	pl5321hb9d3cd8_3	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-encode	3.24	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-encode-locale	1.05	pl5321hdfd78af_7	perl_5
+GI-repeat	perl-exporter	5.74	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-exporter-tiny	1.002002	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-extutils-cbuilder	0.280236	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-extutils-makemaker	7.70	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-file-listing	6.16	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-file-path	2.18	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-file-spec	3.48_01	pl5321hdfd78af_2	perl_5
+GI-repeat	perl-file-temp	0.2304	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-file-which	1.24	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-html-parser	3.81	pl5321h4ac6f70_1	perl_5
+GI-repeat	perl-html-tagset	3.24	pl5321hdfd78af_0	Unknown
+GI-repeat	perl-http-cookiejar-lwp	0.014	pl5321hdfd78af_0	Apache-2.0
+GI-repeat	perl-http-cookies	6.12	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-http-daemon	6.17	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-http-date	6.08	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-http-message	7.04	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-http-negotiate	6.01	pl5321hdfd78af_4	perl_5
+GI-repeat	perl-io-compress	2.216	pl5321h503566f_0	Perl_5
+GI-repeat	perl-io-html	1.004	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-io-socket-ssl	2.075	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-io-zlib	1.15	pl5321hdfd78af_1	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-ipc-cmd	1.04	pl5321hdfd78af_1	perl_5
+GI-repeat	perl-json	4.12	pl5321hcbfc158_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-json-xs	4.04	pl5321h9948957_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-libwww-perl	6.83	pl5321hdfd78af_0	Perl_5
+GI-repeat	perl-list-moreutils	0.430	pl5321hdfd78af_0	apache_2_0
+GI-repeat	perl-list-moreutils-xs	0.430	pl5321h7b50bb2_5	apache_2_0
+GI-repeat	perl-locale-maketext-simple	0.21	pl5321hdfd78af_3	perl_5
+GI-repeat	perl-lwp-mediatypes	6.04	pl5321hdfd78af_1	perl_5
+GI-repeat	perl-lwp-protocol-https	6.17	pl5321hdfd78af_0	Perl_5
+GI-repeat	perl-mime-base64	3.16	pl5321hb9d3cd8_3	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-module-corelist	5.20261119	pl5321hcbfc158_0	Perl_5
+GI-repeat	perl-module-load	0.34	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-module-load-conditional	0.74	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-module-metadata	1.000040	pl5321hdfd78af_0	Perl_5
+GI-repeat	perl-mozilla-ca	20261204	pl5321hcbfc158_0	Unknown
+GI-repeat	perl-net-http	6.24	pl5321hdfd78af_0	Perl_5
+GI-repeat	perl-net-ssleay	1.96	pl5321h34fdc24_0	Artistic-2.0
+GI-repeat	perl-ntlm	1.09	pl5321hdfd78af_5	perl_5
+GI-repeat	perl-params-check	0.38	pl5321hdfd78af_2	perl_5
+GI-repeat	perl-parent	0.243	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-pathtools	3.75	pl5321hb9d3cd8_2	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-perl-ostype	1.010	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-scalar-list-utils	1.70	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-socket	2.043	pl5321hddb4bb6_0	perl_5
+GI-repeat	perl-storable	3.15	pl5321hb9d3cd8_2	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-test-needs	0.002009	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-test-requiresinternet	0.05	pl5321hdfd78af_1	perl_5
+GI-repeat	perl-test-simple	1.302191	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-text-parsewords	3.31	pl5321hd8ed1ab_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-text-soundex	3.05	pl5321hd8ed1ab_1001	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-time-local	1.35	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-timedate	2.38	pl5321hcbfc158_0	Perl_5
+GI-repeat	perl-try-tiny	0.32	pl5321ha770c72_1	MIT
+GI-repeat	perl-types-serialiser	1.01	pl5321hdfd78af_0	perl_5
+GI-repeat	perl-uri	5.40	pl5321h707e725_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-url-encode	0.03	pl5321h9ee0642_1	perl_5
+GI-repeat	perl-version	0.9934	pl5321hb03c661_0	GPL-1.0-or-later OR Artistic-1.0-Perl
+GI-repeat	perl-www-robotrules	6.03	pl5321hdfd78af_0	perl_5
+GI-repeat	pip	26.3.1	pyh8b19718_0	MIT
+GI-repeat	pixman	0.46.4	h54a6638_3	MIT
+GI-repeat	psutil	7.2.2	py311h194be0f_4	BSD-3-Clause
+GI-repeat	pthread-stubs	0.4	h7cc23a3_1004	MIT
+GI-repeat	pyfastx	2.3.1	py311h13f8228_0	MIT
+GI-repeat	pyhmmer	0.12.3	py311hc303176_0	MIT
+GI-repeat	python	3.11.18	h5f976f7_0_cpython	Python-2.0
+GI-repeat	python_abi	3.11	9_cp311	BSD-3-Clause
+GI-repeat	readline	8.3	h45f7bd0_2	GPL-3.0-only
+GI-repeat	recon	1.10	hab16a5f_1	GPL-2.0-or-later
+GI-repeat	repeatafterme	1.0.2	hfa8f182_0	CC0
+GI-repeat	repeatmasker	4.2.6	pl5321hcbfc158_0	Open Software License v2.1
+GI-repeat	repeatmodeler	2.0.9	pl5321hdfd78af_0	Open Software License v2.1
+GI-repeat	repeatscout	1.0.7	h7b50bb2_1	CC0
+GI-repeat	rmblast	2.17.0	hbfc2172_1	OSL-2.1
+GI-repeat	s2n	1.7.15	hd0c8d78_1	Apache-2.0
+GI-repeat	setuptools	84.2.1	pyhe730653_0	MIT
+GI-repeat	sysroot_linux-64	2.39	hc4b9eeb_6	LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later
+GI-repeat	tesorter	2.0.0	pyhdfd78af_0	GPL-3.0-or-later
+GI-repeat	tk	8.6.13	noxft_h1df4ec4_4	TCL
+GI-repeat	trf	4.10.0rc2	h7b50bb2_0	AGPL-3.0-or-later
+GI-repeat	tzdata	2026e	h5d301ff_0	LicenseRef-Public-Domain
+GI-repeat	ucsc-fatotwobit	502	ha7d8dd5_0	Varies; see https://genome.ucsc.edu/license
+GI-repeat	ucsc-twobitinfo	502	ha7d8dd5_0	Varies; see https://genome.ucsc.edu/license
+GI-repeat	ucsc-twobittofa	502	ha7d8dd5_0	Varies; see https://genome.ucsc.edu/license
+GI-repeat	wget	1.25.0	hd86c2a7_2	GPL-3.0-or-later
+GI-repeat	wheel	0.48.0	pyhd8ed1ab_0	MIT
+GI-repeat	xorg-libice	1.1.2	h280c20c_0	MIT
+GI-repeat	xorg-libsm	1.2.6	h0d788c3_1	MIT
+GI-repeat	xorg-libx11	1.8.14	hb83e432_0	MIT
+GI-repeat	xorg-libxau	1.0.12	h7cc23a3_2	MIT
+GI-repeat	xorg-libxdmcp	1.1.5	h7cc23a3_2	MIT
+GI-repeat	xorg-libxext	1.3.7	h7cc23a3_1	MIT
+GI-repeat	xorg-libxrender	0.9.13	h7cc23a3_0	MIT
+GI-repeat	zlib	1.3.2	hc0fcb76_4	Zlib
+GI-repeat	zstd	1.5.7	hb78ec9c_7	BSD-3-Clause

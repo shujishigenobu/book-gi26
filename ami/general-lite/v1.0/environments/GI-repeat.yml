@@ -1,0 +1,10 @@
+name: GI-repeat
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - repeatmodeler
+  - repeatmasker
+variables:
+  FAMDB_DATA_DIR: /home/ubuntu/dfam-db/Dfam_4.0
+prefix: /home/ubuntu/miniforge3/envs/GI-repeat

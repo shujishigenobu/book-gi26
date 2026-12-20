@@ -2,7 +2,8 @@
 
 対象：book-gi26-general-lite-v1.0  
 整理日：2026-12-19  
-状態：出典追記版（末尾の未確認事項・優先確認事項を解消してから確定）
+更新日：2026-12-20  
+状態：TAIR10個別データ利用ポリシー確認反映版（末尾の未確認事項・優先確認事項は継続管理）
 
 本ファイルは、書籍『ゲノムインフォマティクス入門』（ISBN 9784621313329）の演習用AMIに収録した入力データおよび中間解析結果について、元データの出典、本書の演習用に行った処理、利用条件を記録するものである。
 
@@ -119,7 +120,7 @@ AMIの作成後、6つのアーカイブすべてが `tar -tzf` で正常に読�
 - [JGI Phytozome](https://phytozome-next.jgi.doe.gov/)
 - [PhytozomeのArabidopsis配布ファイル一覧（NERSC）](https://portal.nersc.gov/cfs/plant/phytozome_bundle/Athaliana/)
 - [元の配布ファイル](https://portal.nersc.gov/cfs/plant/phytozome_bundle/Athaliana/Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz)
-- [データセット個別のData Release Policy](https://portal.nersc.gov/cfs/plant/phytozome_bundle/Athaliana/Athaliana_167_TAIR10.DataReleasePolicy.html)
+- [データセット個別のData Usage Policy](https://portal.nersc.gov/cfs/plant/phytozome_bundle/Athaliana/Athaliana_167_TAIR10.DataReleasePolicy.html)（2026-12-20確認、利用条件と指定引用文献は第5節参照）
 
 なお、演習用ファイルは拡張子が `.fasta` であるにもかかわらず、gzip圧縮のまま収録されている可能性があることが判明した。実ファイルの形式と影響範囲については第7節で管理する。
 
@@ -194,8 +195,19 @@ NCBI RefSeqを利用したものについては、RefSeqアクセッションと
 
 ### JGI Phytozome / TAIR10
 
-JGIの一般的なデータポリシーでは、公開後に利用制限が解除されたデータは出典を明示して利用できる。ただし、Phytozomeで提供される外部由来のゲノムデータには、データセットごとの追加条件があり得る。今回のTAIR10配布ファイルについては、上記の個別Data Release Policyの所在を確認したが、その本文の照合は未了である。JGIの一般ポリシーのみを根拠に個別ファイルのライセンスを断定しない。
+収録した参照トランスクリプト配列は、JGI Phytozomeが提供するTAIR10の代表転写産物配列セットに由来する。
 
+2026年12月20日、著者がデータセット固有の Data Usage Policy: Arabidopsis thaliana columbia TAIR10 の本文を確認した。同ポリシーには、公開データであること、および以下の指定文献を引用することが明記されている。
+
+> This data set is public. Please cite the following publication
+
+指定引用文献：
+
+- Lamesch P. et al. The Arabidopsis Information Resource (TAIR): improved gene annotation and new tools. Nucleic Acids Research, 40(D1), D1202–D1210. [DOI: 10.1093/nar/gkr1090](https://doi.org/10.1093/nar/gkr1090)
+
+確認した個別ポリシーには、追加の利用制限や再配布禁止の記載はない。JGIの一般的なデータポリシーでも、公開制限が解除されたデータは、その後の利用が可能とされている。今回確認したポリシーを根拠として、出典と指定文献を明示する方針とする。ただし、ポリシー本文には特定のCCライセンスや明示的な再配布許諾の記載はなく、公開データであることのみを根拠に包括的な再配布許諾を断定しない。
+
+- [TAIR10 Data Usage Policy](https://portal.nersc.gov/cfs/plant/phytozome_bundle/Athaliana/Athaliana_167_TAIR10.DataReleasePolicy.html)
 - [JGI Data Portal FAQ](https://sites.google.com/lbl.gov/data-portal-help/home/faq)
 - [JGI Legacy Data Policy](https://jgi.doe.gov/sites/default/files/2025-01/Data%26Support_LegacyDataPolicy.pdf)
 
@@ -214,7 +226,7 @@ JGIの一般的なデータポリシーでは、公開後に利用制限が解�
 | Ch03 納豆菌の元リード | DRR463117が実際の第3章データに対応するか、提出者・引用情報 |
 | Ch03 中間解析結果 | 必要に応じてアーカイブ内の第三者データ・データベースの同梱の有無 |
 | Ch07 RNA-seqリード | 元データセット・作成者は確認済み。演習用6サンプルと9ランの個別対応、具体的な前処理は未確認 |
-| Ch07 参照トランスクリプト | PhytozomeのTAIR10配布ファイル由来と確認済み。個別Data Release Policyの本文および代表転写産物の選定基準は未確認 |
+| Ch07 参照トランスクリプト | PhytozomeのTAIR10配布ファイル由来と確認済み。個別Data Usage Policyの本文確認済み（2026-12-20、公開データ・指定引用文献を第5節に記録）。代表転写産物の選定基準の詳細は未確認。gzip形式に関する確認は第7節で継続管理 |
 | 本書独自の教材・結果 | 著者・権利者による配布方針を確定する |
 
 特に第三者データの再配布条件はAMI公開前に確認する。

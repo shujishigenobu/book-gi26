@@ -1,9 +1,9 @@
 Key	Value
-Name	book-gi26-general-lite-v1.0
+Name	book-gi26-general-lite-v1.0-261220
 Version	1.0
-AMI_ID	ami-0c374c0be099c1670
+AMI_ID	ami-0030e3278d8cb15b5
 Region	ap-northeast-1
-Creation_date	2026-12-19
+Creation_date	2026-12-20
 OS	Ubuntu Server 24.04.5 LTS
 Architecture	x86_64
 EBS_GiB	30

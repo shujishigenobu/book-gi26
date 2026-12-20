@@ -1,13 +1,13 @@
 # Source code information / ソフトウェアのソースコード情報
 
-対象：`book-gi26-general-lite-v1.0`  
-AMI ID：`ami-0c374c0be099c1670`（東京リージョン / ap-northeast-1）  
+対象：`book-gi26-general-lite-v1.0-261220`  
+AMI ID：`ami-0030e3278d8cb15b5`（東京リージョン / ap-northeast-1）  
 版：v1.0  
 更新日：2026-12-20
 
 ## 1. ソフトウェアの構成と利用条件
 
-本AMIは、書籍『ゲノムインフォマティクス入門』（ISBN 9784621313329）の学習用環境として、Ubuntu Linuxに既存の解析ソフトウェアを組み合わせたものである。主にMiniforge / Conda（conda-forge、Bioconda）およびUbuntuのAPTを用いてインストールしたソフトウェアと、Ubuntuのベースイメージに含まれるSnapパッケージを収録している。
+本AMIは、書籍『ゲノムインフォマティクス入門』（ISBN 9784621313329）の学習用環境として、Ubuntu Linuxに既存の解析ソフトウェアを組み合わせたものである。主にMiniforge / Conda（conda-forge、Bioconda）およびUbuntuのAPTを用いてインストールしたソフトウェアを収録している。
 
 AMIの作成者が独自に第三者のソフトウェアのソースコードを改変してビルドしたものではなく、各配布元が提供するパッケージを利用している。ただし、各パッケージには配布元によるパッチやビルド時の変更が含まれる場合がある。
 
@@ -35,7 +35,7 @@ Condaパッケージはbase環境を含め、パッケージ名・バージョ�
 
 Release tag：`ami-general-lite-v1.0`
 
-2026年12月20日時点で、以下の13アーカイブ（合計約2.4 GB）とチェックサム一覧をDraft Releaseにアップロード済みである。リンクはReleaseの公開後に一般利用できる配布先を示す。
+以下の12アーカイブとSHA-256チェックサム一覧を本Releaseで提供する。
 
 ### 3.1 配布ファイル
 
@@ -55,7 +55,6 @@ Release tag：`ami-general-lite-v1.0`
 | [additional-sources.tar.gz](https://github.com/shujishigenobu/book-gi26/releases/download/ami-general-lite-v1.0/book-gi26-general-lite-v1.0-additional-sources.tar.gz) | ライセンス・著作権表示の補完調査で追加取得したソース |
 | [license-supplement.tar.gz](https://github.com/shujishigenobu/book-gi26/releases/download/ami-general-lite-v1.0/book-gi26-general-lite-v1.0-license-supplement.tar.gz) | 別個のライセンスファイルがないパッケージを対象としたライセンス・著作権表示の候補資料および確認記録 |
 | [ubuntu-license-bundle.tar.gz](https://github.com/shujishigenobu/book-gi26/releases/download/ami-general-lite-v1.0/book-gi26-general-lite-v1.0-ubuntu-license-bundle.tar.gz) | AMI作成時のAPTパッケージ一覧、著作権・ライセンス文書、対応するソースパッケージのバージョンと取得先情報 |
-| [snap-license-bundle.tar.gz](https://github.com/shujishigenobu/book-gi26/releases/download/ami-general-lite-v1.0/book-gi26-general-lite-v1.0-snap-license-bundle.tar.gz) | Snapパッケージ一覧、ビルドマニフェスト、ライセンス文書、ソース取得先の調査資料および一部のソース |
 
 チェックサム一覧：[`SHA256SUMS`](https://github.com/shujishigenobu/book-gi26/releases/download/ami-general-lite-v1.0/SHA256SUMS)
 
@@ -77,13 +76,13 @@ shasum -a 256 -c SHA256SUMS
 
 対象ファイルについて `OK` が表示されれば、チェックサムが一致している。
 
-### 3.3 Ubuntu / APTおよびSnapのソース情報
+### 3.3 Ubuntu / APTのソース情報
 
 **Ubuntu / APT：** AMI作成時の695バイナリパッケージについて著作権・ライセンス文書を収集した。455種類のソースパッケージ（パッケージ名とバージョンの組合せ）に対応する1,395件のソースファイル情報を、`ubuntu-license-bundle` 内の `apt-source-file-manifest.tsv` に記録している。通常のAPTインデックスで該当バージョンを確認できない5ソースパッケージについては、Launchpadに同一バージョンのソース記述ファイル（.dsc）を確認した。
 
 このアーカイブはUbuntuの全ソースコードを格納したものではない。該当バージョンのソース取得先を案内する資料であり、ファイル名、取得先URL、利用できるチェックサム等を収録している。
 
-**Snap：** 検証インスタンス上で確認したamazon-ssm-agent 3.3.4793.0（rev 13349）、core22 20261106（rev 3177）、snapd 2.78（rev 28332）について、ライセンス文書と利用可能なビルド情報を収集した。core22およびsnapdに収録される272バイナリパッケージについて上流ソースとの対応を調査し、260件を対応付けた。残る12件には個別ビルド、PPA、ESM由来のパッケージ等が含まれる。ビルドマニフェストと個別調査資料を収録しているが、全構成要素の正確な対応ソースを確保したことを示すものではない。
+**最終公開AMIの構成：** 公開版ではSnapパッケージ、snapdおよびAmazon SSM Agentを収録していない。Ubuntu/APT関連資料はsnapd削除前に収集したものであり、695件のバイナリパッケージの情報を保持している。最終公開AMIのAPTパッケージ数は694件である。
 
 上流の参照先：
 
@@ -92,9 +91,6 @@ shasum -a 256 -c SHA256SUMS
 - [Ubuntu Packages](https://packages.ubuntu.com/)
 - [Launchpad — Ubuntu](https://launchpad.net/ubuntu)
 - [Ubuntuの知的財産権ポリシー](https://ubuntu.com/legal/intellectual-property-policy)
-- [Snapのcore22ソースリポジトリ](https://github.com/snapcore/core22)
-- [snapdソースリポジトリ](https://github.com/canonical/snapd)
-- [Amazon SSM Agentソースリポジトリ](https://github.com/aws/amazon-ssm-agent)
 
 ## 4. ライセンス情報の補足と確認範囲
 
@@ -107,7 +103,7 @@ Condaのライセンス一覧は配布パッケージのメタデータに基づ
 
 本AMIのために収集したソースアーカイブは、取得元のレシピやチェックサムに基づく資料である。パッケージによっては、親レシピとの対応、同梱の第三者コード、ビルドに用いた変更、著作権表示等に追加確認が必要なものがある。ライセンス補完資料には確認候補も含まれ、すべてが個々のパッケージに適用される正式なライセンス文書と確定したものではない。
 
-特に、GPL/LGPLの各バージョンに応じた対応ソースの提供条件、OSL 2.1の配布条件、Ubuntuの過去版およびSnapの個別ビルドのソースアクセスについては、資料の収集・公開だけで全要件への適合が確定するわけではない。本書の配布元による確認の記録として、収集済みの資料と未確認事項を区別している。本文書は全収録ソフトウェアについてのライセンス適合を保証するものではない。
+特に、GPL/LGPLの各バージョンに応じた対応ソースの提供条件、OSL 2.1の配布条件、Ubuntuの過去版のソースアクセスについては、資料の収集・公開だけで全要件への適合が確定するわけではない。本書の配布元による確認の記録として、収集済みの資料と未確認事項を区別している。本文書は全収録ソフトウェアについてのライセンス適合を保証するものではない。
 
 データベースおよび演習データの出典・利用条件については、以下の別文書を参照されたい。
 
@@ -124,15 +120,15 @@ Condaのライセンス一覧は配布パッケージのメタデータに基づ
 
 ## English summary
 
-This AMI (`book-gi26-general-lite-v1.0`, `ami-0c374c0be099c1670`, Tokyo region) is an educational computing environment for the textbook *ゲノムインフォマティクス入門* (ISBN 9784621313329) by Shuji Shigenobu. It combines existing Ubuntu, Conda and Snap software packages. Third-party software remains subject to its respective licenses. The educational purpose of the AMI does not restrict rights granted under those licenses.
+This AMI (`book-gi26-general-lite-v1.0-261220`, `ami-0030e3278d8cb15b5`, Tokyo region) is an educational computing environment for the textbook *ゲノムインフォマティクス入門* (ISBN 9784621313329) by Shuji Shigenobu. It combines existing Ubuntu and Conda software packages. Third-party software remains subject to its respective licenses. The educational purpose of the AMI does not restrict rights granted under those licenses.
 
-Source archives, build recipes, patches, collected license and copyright notices, and source-location manifests are organized in 13 archives, accompanied by `SHA256SUMS`, at the following distribution location:
+Source archives, build recipes, patches, collected license and copyright notices, and source-location manifests are organized in 12 archives, accompanied by `SHA256SUMS`, at the following distribution location:
 
 **[GitHub Release: ami-general-lite-v1.0](https://github.com/shujishigenobu/book-gi26/releases/tag/ami-general-lite-v1.0)**
 
-As of December 20, 2026, these assets have been uploaded to a draft release; public access will be available once the release is published. See section 3 for the archive list and checksum verification instructions.
+See section 3 for the archive list and checksum verification instructions.
 
-The Conda metadata covers 831 distinct package builds. The Ubuntu bundle covers 695 binary packages and records source file locations for 455 distinct source package/version pairs. The Snap bundle includes build manifests, notices and source investigation records. The Ubuntu and Snap bundles are not complete local mirrors of all corresponding sources.
+The Conda metadata covers 831 distinct package builds. The Ubuntu bundle covers 695 binary packages and records source file locations for 455 distinct source package/version pairs. The final AMI does not include Snap packages, snapd or Amazon SSM Agent. The Ubuntu bundle preserves the original records collected before snapd was removed; the final AMI contains 694 APT binary packages. The Ubuntu bundle is not a complete local mirror of all corresponding sources.
 
 These materials distinguish collected source code from source-location information and license-notice candidates. Some package-specific source, notice and redistribution requirements remain subject to review; the availability of these materials is not a certification of complete corresponding-source coverage or license compliance.
 

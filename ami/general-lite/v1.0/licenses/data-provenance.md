@@ -240,7 +240,7 @@ NCBI RefSeqを利用したものについては、RefSeqアクセッションと
 - 状態：General Environment Lite v1.0について動作確認・Wikiへの注記を完了。今回のAMIではファイルを変更せず、将来的に形式を統一する予定。
 - 対象：`Athaliana_transcript_ref.fasta`
 - 問題：拡張子は非圧縮FASTAを示すが、実体はgzip圧縮されている。
-- 関連配布物：第7章専用AMI（`ami-0d550c105bec28f24`）、General Environment Lite v1.0（`ami-0c374c0be099c1670`）、GitHub Release `ch07-data-v1.0`。
+- 関連配布物：第7章専用AMI（`ami-0d550c105bec28f24`）、General Environment Lite v1.0（`ami-0030e3278d8cb15b5`）、GitHub Release `ch07-data-v1.0`。
 
 #### 検証結果
 
